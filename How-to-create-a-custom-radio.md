@@ -1,0 +1,28 @@
+# Introduction
+
+The process of creating a custom radio is divided in two categories : 
+- Personal Radio
+- RadioMode
+
+# Personal Radio
+## Introduction
+> [!IMPORTANT]
+> This Radio is for player and is not mean to be share through a mod, if you want to create a radio and share it to other player please read the RadioMode section.
+
+This radio is unoptimized but really simple to create, to edit and give access to the basic modification.
+
+## Create a Radio station
+Here is all the steps to create a custom radio :
+1. You first need to locate where the customs Radio folder located in `YourGame/BepInEx/Plugins/ExtendedRadio/CustomRadio`
+2. In this folder you can create a new folder, the name of this folder is going to be the name of your radio.
+3. Place all your OGG file inside the folder you just create.
+4. it's done
+
+> [!NOTE]
+Your radio will appear in the `Public citizen radio` radio network, if you want to have a custom radio network go [here](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Extended-Radio-wiki#)
+
+To create a custom Radio station, you simply need to create a folder and place you ogg files inside
+
+## Create a Radio Network
+
+A Radio Network is a container of radio, like "Urban City radio" or "Public Citizen Radio"
