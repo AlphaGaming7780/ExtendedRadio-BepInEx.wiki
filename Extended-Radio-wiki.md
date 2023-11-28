@@ -1,11 +1,7 @@
-# Extended Radio wiki!
-## Table of content
+# Table of content
 * Requirement
-* [Installation]()
+* [Installation](https://github.com/AlphaGaming7780/ExtendedRadio/wiki#installation)
 * How to create a radio
-
-
-
 
 # Installation
 > [!NOTE]  
