@@ -32,3 +32,11 @@ Here is all the steps to create a custom radio network :
 2. In this folder you can create a new folder, the name of this folder is going to be the name of your radio network.
 3. Copy or create all the radio station you want to be in this network, inside the folder you just create.
 4. it's done
+
+## Add Custom Icon
+To add an icon to a radio station/network follow these steps:
+1. Your icon file needs to be an SVG format.
+2. Go in the folder of the radio station/network you want to add an icon.
+3. place your icon inside this folder.
+4. Rename your SVG file to `icon.svg`.
+5. Done
