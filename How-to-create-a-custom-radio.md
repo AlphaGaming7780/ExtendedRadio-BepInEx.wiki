@@ -1,3 +1,6 @@
+> [!WARNING]
+This mod is still in development, so this wiki is maybe out of date, if you have any issue join the discord and ping me (triton_supreme).
+
 # Introduction
 
 The process of creating a custom radio is divided in two categories : 
