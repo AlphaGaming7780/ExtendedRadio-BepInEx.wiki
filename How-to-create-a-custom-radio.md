@@ -7,7 +7,7 @@ The process of creating a custom radio is divided in two categories :
 # Personal Radio
 ## Introduction
 > [!IMPORTANT]
-> This Radio is for player and is not mean to be share through a mod, if you want to create a radio and share it to other player please read the RadioMode section.
+> This Radio is for player and is not mean to be share through a mod, if you want to create a radio and share it to other player, please read the RadioMode section.
 
 This radio is unoptimized but really simple to create, to edit and give access to the basic modification.
 
