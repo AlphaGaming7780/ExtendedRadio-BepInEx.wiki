@@ -40,3 +40,21 @@ To add an icon to a radio station/network follow these steps:
 3. place your icon inside this folder.
 4. Rename your SVG file to `icon.svg`.
 5. Done
+
+## Folder example
+```
+CustomRadio
+├───TestNetwork -> New radio network
+│   │   icon.svg -> Icon for the network
+│   │
+│   └───TestRadio -> New Radio station inside the network
+│           icon.svg -> Icon for the radio
+│           audio1.ogg -> Audio file in the radio
+│           audio2.ogg -> Audio file in the radio
+│           ...
+│
+└───TestRadio_2 -> New Radio station
+        audio1.ogg -> Audio file in the radio
+        audio2.ogg -> Audio file in the radio
+        ...
+```
