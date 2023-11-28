@@ -19,7 +19,7 @@ Here is all the steps to create a custom radio :
 4. it's done
 
 > [!NOTE]
-Your radio will appear in the `Public citizen radio` radio network, if you want to have a custom radio network go [here](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Extended-Radio-wiki#)
+Your radio will appear in the `Public citizen radio` radio network, if you want to have a custom radio network go [here](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/How-to-create-a-custom-radio#create-a-radio-network)
 
 To create a custom Radio station, you simply need to create a folder and place you ogg files inside
 
