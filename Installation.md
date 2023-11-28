@@ -2,7 +2,6 @@
 > [!NOTE]  
 To install and use this mod, you need to have all the requirement, you can find them here.
 
-## Download the mod
 This mod can be downloaded from this GitHub or on Thunderstore.
 
 If you want to download from GitHub you can do this here
