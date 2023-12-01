@@ -63,7 +63,7 @@ CustomRadio
 
 Your folder can have 3 different arrangement :
 - [RadioJson](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#radiojson) (Only use one big Json file to store everything's) (Not recommended, see [Files Arrangement Benchmark]()) (DEV BUILD ONLY)
-- [RadioJsonAndPath]() (Use Both folder and Json to store the Data) (Recommended) (DEV BUILD ONLY)
+- [RadioJsonAndPath](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#radiopathandjson) (Use Both folder and Json to store the Data) (Recommended) (DEV BUILD ONLY)
 - [RadioPath]() (use only folder to store Data, can store fewer data Than the Two else) (Not recommended, see [Files Arrangement Benchmark]())
 
 ## RadioJson
