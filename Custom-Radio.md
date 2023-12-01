@@ -62,7 +62,7 @@ CustomRadio
 # The arrangement of files
 
 Your folder can have 3 different arrangement :
-- [RadioJson]() (Only use one big Json file to store everything's) (Not recommended, see [Files Arrangement Benchmark]()) (DEV BUILD ONLY)
+- [RadioJson](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#radiojson) (Only use one big Json file to store everything's) (Not recommended, see [Files Arrangement Benchmark]()) (DEV BUILD ONLY)
 - [RadioJsonAndPath]() (Use Both folder and Json to store the Data) (Recommended) (DEV BUILD ONLY)
 - [RadioPath]() (use only folder to store Data, can store fewer data Than the Two else) (Not recommended, see [Files Arrangement Benchmark]())
 
@@ -70,6 +70,11 @@ Your folder can have 3 different arrangement :
 This file arrangement store all the data inside one single JSON file,.
 
 ### Example of JSON file
+
+    Test
+    Hello
+
+
 ```json
 {
     "name": "RadioJson",
