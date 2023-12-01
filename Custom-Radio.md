@@ -15,7 +15,7 @@ The process of creating a custom radio is divided in two categories :
 This radio is unoptimized but really simple to create, to edit and give access to the basic modification.
 
 ## Create a Radio channel
-Here are all the steps to create a custom radio station:
+Here are all the steps to create a custom radio channel:
 1. First, you need to locate where the customs Radio folder is `YourGame/BepInEx/Plugins/ExtendedRadio/CustomRadio`.
 2. In this folder you can create a new folder, the name of this folder is going to be the name of your radio channel.
 3. Place all your OGG file inside the folder you just create.
