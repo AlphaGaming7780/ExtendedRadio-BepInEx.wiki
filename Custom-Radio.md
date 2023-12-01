@@ -27,14 +27,14 @@ Your radio will appear in the `Public citizen radio` radio network, if you want 
 
 ## Create a Radio Network
 
-Here is all the steps to create a custom radio network :
-1. First you need to locate where the customs Radio folder is `YourGame/BepInEx/Plugins/ExtendedRadio/CustomRadio`.
+Here are all the steps to create a custom radio network :
+1. First, you need to locate where the customs Radio folder is `YourGame/BepInEx/Plugins/ExtendedRadio/CustomRadio`.
 2. In this folder you can create a new folder, the name of this folder is going to be the name of your radio network.
 3. Copy or create all the radio station you want to be in this network, inside the folder you just create.
 4. it's done
 
 ## Add Custom Icon
-To add an icon to a radio station/network follow these steps:
+To add an icon to a radio channel/network, follow these steps:
 1. Your icon file needs to be an SVG format.
 2. Go in the folder of the radio station/network you want to add an icon.
 3. place your icon inside this folder.
