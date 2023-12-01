@@ -241,3 +241,40 @@ To understand how radio are created and why you need to create all the Folder an
 ### Add Audio Files
 I recommend you to add your audio file in the same folder where it's located `Segment.json` files you create at the previous stage.
 So you only need to write the name of the file.ogg inside `PathToSong` propriety.
+
+# Files Arrangement Benchmark
+
+Here is the test, where I take the time it takes to create the same Radio using the 3 different Files Arrangement
+```
+test whiteout quitting the game
+Test 1
+[Info   : Unity Log] RadioFromJson = 22ms
+[Info   : Unity Log] RadioFromPathAndJson = 7ms
+[Info   : Unity Log] RadioFromPath = 13ms
+
+Test 2
+[Info   : Unity Log] RadioFromJson = 13ms
+[Info   : Unity Log] RadioFromPathAndJson = 4ms
+[Info   : Unity Log] RadioFromPath = 10ms
+
+Test 3
+[Info   : Unity Log] RadioFromJson = 10ms
+[Info   : Unity Log] RadioFromPathAndJson = 2ms
+[Info   : Unity Log] RadioFromPath = 5ms
+
+Test quitting the game each time.
+Test 1
+[Info   : Unity Log] RadioFromJson = 21ms
+[Info   : Unity Log] RadioFromPathAndJson = 6ms
+[Info   : Unity Log] RadioFromPath = 12ms
+
+Test 2
+[Info   : Unity Log] RadioFromJson = 20ms
+[Info   : Unity Log] RadioFromPathAndJson = 7ms
+[Info   : Unity Log] RadioFromPath = 14ms
+
+Test 3
+[Info   : Unity Log] RadioFromJson = 23ms
+[Info   : Unity Log] RadioFromPathAndJson = 6ms
+[Info   : Unity Log] RadioFromPath = 13ms
+```
