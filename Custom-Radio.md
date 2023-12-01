@@ -70,17 +70,12 @@ Your folder can have 3 different arrangement :
 This file arrangement store all the data inside one single JSON file,.
 
 ### Example of JSON file
-
-    Test
-    Hello
-
-
 ```json
 {
     "name": "RadioJson",
-    "nameId": "I love My Radio", // Useless, don't know what it does.
+    "nameId": "IDK", // Useless, don't know what it does.
     "description": "My cool radio",
-    "icon": "coui://extendedradio/CustomRadio/TestNetwork/Json/icon.svg",
+    "icon": "coui://extendedradio/CustomRadio/TestRadio/icon.svg",
     "network": "TestNetwork",
     "programs": [
         {
@@ -96,7 +91,7 @@ This file arrangement store all the data inside one single JSON file,.
                     "type": "Playlist",
                     "clips": [
                         {
-                            "PathToSong": "Portal 2 - Volume 1 - Track 19 - Turret Wife Serenade [Remix].ogg",
+                            "PathToSong": "audio1.ogg",
                             "Title": "TEST",
                             "Album": null,
                             "Artist": null,
@@ -114,7 +109,7 @@ This file arrangement store all the data inside one single JSON file,.
                             "fadeoutTime": 1
                         },
                         {
-                            "PathToSong": "Portal Radio DECOMPRESSED.ogg",
+                            "PathToSong": "MyFolder\\audi2.ogg",
                             "Title": "TEST2",
                             "Album": null,
                             "Artist": null,
@@ -142,4 +137,14 @@ This file arrangement store all the data inside one single JSON file,.
         }
     ]
 }
+```
+## Example of file hierarchy
+CustomRadio
+└───TestRadio -> New Radio station
+    │   Radio.json -> The JSON file that contain the JSON example, NEED TO BE CALLED THIS
+    │   icon.svg -> The image of the radio (OPTIONAL)
+    │   audio1.ogg
+    │
+    └───MyFolder
+            audio2.ogg
 ```
