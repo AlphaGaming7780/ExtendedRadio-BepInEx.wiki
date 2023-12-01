@@ -237,3 +237,7 @@ To understand how radio are created and why you need to create all the Folder an
 }
 ```
 - save and quit.
+
+### Add Audio Files
+I recommend you to add your audio file in the same folder where it's located `Segment.json` files you create at the previous stage.
+So you only need to write the name of the file.ogg inside `PathToSong` propriety.
