@@ -59,7 +59,7 @@ CustomRadio
         ...
 ```
 
-# The arrangement of files
+# The arrangement of files For Radio
 
 Your folder can have 3 different arrangement :
 - [RadioJson](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#radiojson) (Only use one big Json file to store everything's) (Not recommended, see [Files Arrangement Benchmark]()) (DEV BUILD ONLY)
@@ -67,7 +67,7 @@ Your folder can have 3 different arrangement :
 - [RadioPath]() (use only folder to store Data, can store fewer data Than the Two else) (Not recommended, see [Files Arrangement Benchmark]())
 
 ## RadioJson
-This file arrangement store all the data inside one single JSON file,.
+This file arrangement store all the data inside one single JSON file.
 
 ### Example of JSON file
 ```json
@@ -148,3 +148,91 @@ CustomRadio
     └───MyFolder
             audio2.ogg
 ```
+
+## RadioPathAndJson
+This file arrangement store all the data in both Folder and JSON file.
+
+### Create The Radio Channel
+To understand how radio are created and why you need to create all the Folder and files, Read []()
+- Go into the folder where you want to create your radio (see [Introduction](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#introduction))
+- create a folder, and go in.
+- create a new file named `RadioChannel.json`.
+- Open the file you just create and copy/past this code :
+```
+{
+    "name": "TheNameOfYourRadio",
+    "nameId": "DoNothing",
+    "description": "TheDescriptionOfYourRadio",
+    "icon": "coui://extendedradio/resources/DefaultIcon.svg",
+    "network": "TheNetworkOfYourRadio"
+}
+```
+- save and quit.
+
+### Create The Program
+- create a folder, and go in.
+- create a new file named `Program.json`.
+- Open the file you just create and copy/past this code :
+```
+{
+    "name": "My Custom Program",
+    "description": "My Custom Program",
+    "icon": "coui://extendedradio/resources/DefaultIcon.svg",
+    "startTime": "00:00",
+    "endTime": "00:00",
+    "loopProgram": true,
+    "pairIntroOutro": false
+}
+```
+- save and quit.
+
+### Create The Segment
+- create a folder, and go in.
+- create a new file named `Segment.json`.
+- Open the file you just create and copy/past this code :
+```
+{
+    "type": "Playlist",
+    "clips": [
+        {
+            "PathToSong": "Path To Your Song starting from the folder where this file is in",
+            "Title": "MySong1",
+            "Album": null,
+            "Artist": null,
+            "Type": null,
+            "Brand": null,
+            "RadioStation": null,
+            "RadioChannel": null,
+            "PSAType": null,
+            "AlertType": null,
+            "NewsType": null,
+            "WeatherType": null,
+            "loopStart": -1,
+            "loopEnd": -1,
+            "alternativeStart": -1,
+            "fadeoutTime": 1
+        },
+        {
+            "PathToSong": "Path To Your Song 2 starting from the folder where this file is in",
+            "Title": "MySong2",
+            "Album": null,
+            "Artist": null,
+            "Type": null,
+            "Brand": null,
+            "RadioStation": null,
+            "RadioChannel": null,
+            "PSAType": null,
+            "AlertType": null,
+            "NewsType": null,
+            "WeatherType": null,
+            "loopStart": -1,
+            "loopEnd": -1,
+            "alternativeStart": -1,
+            "fadeoutTime": 1
+        }
+    ],
+    "tags": [],
+    "clipsCap": 2
+}
+```
+- save and quit.
