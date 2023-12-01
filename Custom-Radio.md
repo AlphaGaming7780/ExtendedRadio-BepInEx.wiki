@@ -138,8 +138,8 @@ This file arrangement store all the data inside one single JSON file.
     ]
 }
 ```
-```
 ## Example of file hierarchy
+```
 CustomRadio
 └───TestRadio -> New Radio station
     │   Radio.json -> The JSON file that contain the JSON example, NEED TO BE CALLED THIS
