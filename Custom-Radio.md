@@ -5,7 +5,7 @@ This mod is still in development, so this wiki is maybe out of date, if you have
 
 The process of creating a custom radio is divided in two categories : 
 - Personal Radio
-- RadioMode
+- Radio Mode
 
 # Personal Radio
 ## Introduction
@@ -58,3 +58,10 @@ CustomRadio
         audio2.ogg -> Audio file in the radio
         ...
 ```
+
+# The arrangement of files
+
+Your folder can have 3 different arrangement :
+- [RadioJson]() (Only use one big Json file to store everything's) (Not recommended, see [Files Arrangement Benchmark]()) (DEV BUILD ONLY)
+- [RadioJsonAndPath]() (Use Both folder and Json to store the Data) (Recommended) (DEV BUILD ONLY)
+- [RadioPath]() (use only folder to store Data, can store fewer data Than the Two else) (Not recommended, see [Files Arrangement Benchmark]()) (DEV BUILD ONLY)
