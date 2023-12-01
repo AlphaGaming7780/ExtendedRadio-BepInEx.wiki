@@ -64,4 +64,77 @@ CustomRadio
 Your folder can have 3 different arrangement :
 - [RadioJson]() (Only use one big Json file to store everything's) (Not recommended, see [Files Arrangement Benchmark]()) (DEV BUILD ONLY)
 - [RadioJsonAndPath]() (Use Both folder and Json to store the Data) (Recommended) (DEV BUILD ONLY)
-- [RadioPath]() (use only folder to store Data, can store fewer data Than the Two else) (Not recommended, see [Files Arrangement Benchmark]()) (DEV BUILD ONLY)
+- [RadioPath]() (use only folder to store Data, can store fewer data Than the Two else) (Not recommended, see [Files Arrangement Benchmark]())
+
+## RadioJson
+This file arrangement store all the data inside one single JSON file,.
+
+### Example of JSON file
+```json
+{
+    "name": "RadioJson",
+    "nameId": "I love My Radio", // Useless, don't know what it does.
+    "description": "My cool radio",
+    "icon": "coui://extendedradio/CustomRadio/TestNetwork/Json/icon.svg",
+    "network": "TestNetwork",
+    "programs": [
+        {
+            "name": "My Custom Program",
+            "description": "My Custom Program",
+            "icon": "coui://UIResources/Media/Radio/TheVibe.svg",
+            "startTime": "00:00",
+            "endTime": "00:00",
+            "loopProgram": true,
+            "pairIntroOutro": false,
+            "segments": [
+                {
+                    "type": "Playlist",
+                    "clips": [
+                        {
+                            "PathToSong": "Portal 2 - Volume 1 - Track 19 - Turret Wife Serenade [Remix].ogg",
+                            "Title": "TEST",
+                            "Album": null,
+                            "Artist": null,
+                            "Type": null,
+                            "Brand": null,
+                            "RadioStation": null,
+                            "RadioChannel": null,
+                            "PSAType": null,
+                            "AlertType": null,
+                            "NewsType": null,
+                            "WeatherType": null,
+                            "loopStart": -1,
+                            "loopEnd": -1,
+                            "alternativeStart": -1,
+                            "fadeoutTime": 1
+                        },
+                        {
+                            "PathToSong": "Portal Radio DECOMPRESSED.ogg",
+                            "Title": "TEST2",
+                            "Album": null,
+                            "Artist": null,
+                            "Type": null,
+                            "Brand": null,
+                            "RadioStation": null,
+                            "RadioChannel": null,
+                            "PSAType": null,
+                            "AlertType": null,
+                            "NewsType": null,
+                            "WeatherType": null,
+                            "loopStart": -1,
+                            "loopEnd": -1,
+                            "alternativeStart": -1,
+                            "fadeoutTime": 1
+                        }
+                    ],
+                    "tags": [
+                        "type:Music",
+                        "radio channel:TestRadio"
+                    ],
+                    "clipsCap": 2
+                }
+            ]
+        }
+    ]
+}
+```
