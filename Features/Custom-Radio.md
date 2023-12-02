@@ -1,5 +1,5 @@
 > [!WARNING]
-> This Wiki has been made for the 0.3.0 version, which it's in Pre-release, if you use the latest version (0.2.x) go [HERE](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#before-0.3.0).
+> This Wiki has been made for the 0.3.0 version, which it's in Pre-release, if you use the latest version (0.2.x) go [HERE](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#before-030).
 This mod is still in development, so this wiki is maybe out of date, if you have any issue join the discord and ping me (triton_supreme).
 
 # Introduction
