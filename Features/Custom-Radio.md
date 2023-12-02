@@ -169,7 +169,7 @@ So you only need to write the name of the file.ogg inside `PathToSong` propriety
 
 _Made by CityRat_
 
-<details>
+<!-- <details>
 <summary>Without a Network</summary>
 
 ```
@@ -209,7 +209,7 @@ My Custom Network
                 Segment.json
 ```
 
-</details>
+</details> -->
 
 # Before 0.3.0
 
