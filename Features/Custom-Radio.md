@@ -163,13 +163,14 @@ I recommend you to add your audio file in the same folder where it's located `Se
 So you only need to write the name of the file.ogg inside `PathToSong` propriety.
 
 ## Files hierarchy
+<img src="image.png" width="256">
 
-
-![Made by CityRat](image.png)
+_Made by CityRat_
 
 <details>
-<summary>Radio Elements</summary>
+<summary>Without a Network</summary>
 
+```
 My Cool Radio
 │   icon.svg
 │   RadioChannel.json
@@ -181,6 +182,7 @@ My Cool Radio
             audio1.ogg
             audio2.ogg
             Segment.json
+```
 
 </details>
 
