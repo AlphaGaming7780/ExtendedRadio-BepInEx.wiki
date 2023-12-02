@@ -26,7 +26,46 @@ Once you find this folder you can, either create a [RadioNetwork](https://github
 
 # Radio Mod
 
-If you don't know how to create a mod, join one or the two discord mentioned in the [Community](https://github.com/AlphaGaming7780/ExtendedRadio#community) and asked people how to do it.
+In your mod you can add this line inside your patches files:
+
+```c#
+	[HarmonyPatch(typeof(GameManager), "InitializeThumbnails")]
+    internal class GameManager_InitializeThumbnails
+    {	
+		static readonly string IconsResourceKey = $"{MyPluginInfo.PLUGIN_NAME.ToLower()}";
+
+		public static readonly string COUIBaseLocation = $"coui://{IconsResourceKey}";
+
+        static void Prefix(GameManager __instance)
+        {		
+
+            // This code add your custom .svg into the game "database", so now you can use "coui://your_assembly_name_to_lower/path_to_image.svg"
+
+			var gameUIResourceHandler = (GameUIResourceHandler)GameManager.instance.userInterface.view.uiSystem.resourceHandler;
+            
+			if (gameUIResourceHandler == null)
+            {
+                Debug.LogError("Failed retrieving GameManager's GameUIResourceHandler instance, exiting.");
+                return;
+            }
+			
+			gameUIResourceHandler.HostLocationsMap.Add(
+                IconsResourceKey,
+                new List<string> {
+                    Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location)
+                }
+            );
+
+            // now this lins is going to register the directory of your radio, so the mod know they need to look at this directory to load your radio.
+
+            // Change the CustomRadio to the name of the folder where you are going to place/create your Network/RadioChannel
+
+            ExtendedRadio.ExtendedRadio.RegisterCustomRadioDirectory(Path.Combine(Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location), "CustomRadio"));
+		}
+	}
+```
+
+If you don't know how to create a mod, join one or the two discord mentioned in the [Community](https://github.com/AlphaGaming7780/ExtendedRadio#community) and asked people how to do it. There is also a lot of mod template for C:S2.
 
 
 # Create a Radio Network
