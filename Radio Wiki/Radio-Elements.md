@@ -73,4 +73,97 @@ The path to the icon of the Radio Network, is value depend of your mod, if yous 
 
 # Segment
 
+The segment is an essential compoent of the radio, he store all the Audio Asset and say what these AudioAsset is for.
+
+## The JSON Format
+```json
+{
+    "type": "Playlist",
+    "clips": [],
+    "tags": [
+        "type:Music",
+        "radio channel:TestRadio"
+    ],
+    "clipsCap": 2
+}
+```
+## The propieties
+Here I am going to explain eache propiety of the JSON above
+
+### type
+The type is the element that say what is this segment for, like Playlit or Comercial, here is all the available type: 
+
+```
+{
+    Playlist,
+    Talkshow,
+    PSA,
+    Weather,
+    News,
+    Commercial,
+    Emergency
+}
+```
+
+### clips
+This propiety store all the [Audio Asset](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#audioasset)
+
+<details>
+<summary>Example</summary>
+
+This Clips store two [Audio Asset](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#audioasset).
+```json
+    "clips": [
+        {
+            "PathToSong": "Portal 2 - Volume 1 - Track 19 - Turret Wife Serenade [Remix].ogg",
+            "Title": null,
+            "Album": null,
+            "Artist": null,
+            "Type": null,
+            "Brand": null,
+            "RadioStation": null,
+            "RadioChannel": null,
+            "PSAType": null,
+            "AlertType": null,
+            "NewsType": null,
+            "WeatherType": null,
+            "loopStart": -1,
+            "loopEnd": -1,
+            "alternativeStart": -1,
+            "fadeoutTime": 1
+        },
+        {
+            "PathToSong": "Portal Radio DECOMPRESSED.ogg",
+            "Title": null,
+            "Album": null,
+            "Artist": null,
+            "Type": null,
+            "Brand": null,
+            "RadioStation": null,
+            "RadioChannel": null,
+            "PSAType": null,
+            "AlertType": null,
+            "NewsType": null,
+            "WeatherType": null,
+            "loopStart": -1,
+            "loopEnd": -1,
+            "alternativeStart": -1,
+            "fadeoutTime": 1
+        }
+    ],
+```
+
+</details>
+
+### tags
+
+IDK, The game add this tag, maybe it's useless
+
+### clipsCap
+
+The clips cap it's the amount of AudioAsset to loads when the game want plays this segment.
+
+When the game want to load this segment is going to randomly take the clipsCap of AudioAsset from is clips.
+
+
 # AudioAsset

@@ -100,7 +100,7 @@ to create a segment read : [Create The Segment](https://github.com/AlphaGaming77
 ## Create The Segment
 To create a segment follow this steps:
 1) Go inside your program folder.
-2) create a folder (I recommend you to name the folder with the segment Type) and go inside.
+2) create a folder, name it with your segment type and go inside.
 3) create a new file named `Segment.json`.
 4) Open the file you just create and copy/past this code :
 ```json
@@ -162,6 +162,41 @@ Add all your audio file inside the segment folder you just create a the previous
 I recommend you to add your audio file in the same folder where it's located `Segment.json` file you create at the previous stage.
 So you only need to write the name of the file.ogg inside `PathToSong` propriety.
 
+## Files hierarchy
+
+<details>
+<summary>Radio Elements</summary>
+
+* [Radio Network](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#radio-network)
+* Radio Channel
+* Program
+* Segment
+* AudioAsset
+
+</details>
+
+<details>
+<summary>With a Network</summary>
+
+```
+My Custom Network
+│   icon.svg
+│   RadioNetwork.json
+│
+└───My Cool Radio
+    │   icon.svg
+    │   RadioChannel.json
+    │
+    └───program1
+        │   Program.json
+        │
+        └───Playlist
+                Portal 2 - Volume 1 - Track 19 - Turret Wife Serenade [Remix].ogg
+                Portal Radio DECOMPRESSED.ogg
+                Segment.json
+```
+
+</details>
 
 ## RadioPath
 
