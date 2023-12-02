@@ -8,6 +8,7 @@
 
 * [Introduction](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio)
 * [Personal Radio](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#personal-radio)
+* [Radio Mod](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#personal-radio)
 * [Create a RadioNetwork](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-network)
 * [Create a RadioChannel](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-channel)
 
