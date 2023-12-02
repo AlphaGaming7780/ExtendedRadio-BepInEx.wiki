@@ -14,17 +14,6 @@ The process of creating a custom radio is divided in two categories :
 
 This radio is unoptimized but really simple to create, to edit and give access to the basic modification.
 
-## Create a Radio channel
-Here are all the steps to create a custom radio channel:
-1. First, you need to locate where the customs Radio folder is `YourGame/BepInEx/Plugins/ExtendedRadio/CustomRadio`.
-2. In this folder you can create a new folder, the name of this folder is going to be the name of your radio channel.
-3. Place all your OGG file inside the folder you just create.
-4. it's done
-
-> [!NOTE]
-Your radio will appear in the `Public citizen radio` radio network, if you want to have a custom radio network go [here](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/How-to-create-a-custom-radio#create-a-radio-network)
-
-
 ## Create a Radio Network
 
 Here are all the steps to create a custom radio network :
@@ -32,6 +21,9 @@ Here are all the steps to create a custom radio network :
 2. In this folder you can create a new folder, the name of this folder is going to be the name of your radio network.
 3. Copy or create all the radio station you want to be in this network, inside the folder you just create.
 4. it's done
+
+> [!NOTE]
+Your radio will appear in the `Public citizen radio` radio network, if you want to have a custom radio network go [here](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/How-to-create-a-custom-radio#create-a-radio-network)
 
 ## Add Custom Icon
 To add an icon to a radio channel/network, follow these steps:
@@ -242,7 +234,17 @@ To understand how radio are created and why you need to create all the Folder an
 I recommend you to add your audio file in the same folder where it's located `Segment.json` files you create at the previous stage.
 So you only need to write the name of the file.ogg inside `PathToSong` propriety.
 
-# Files Arrangement Benchmark
+## RadioPath
+
+
+### Create a Radio
+Here are all the steps to create a custom radio channel:
+1. First, you need to locate where the customs Radio folder is `YourGame/BepInEx/Plugins/ExtendedRadio/CustomRadio`.
+2. In this folder you can create a new folder, the name of this folder is going to be the name of your radio channel.
+3. Place all your OGG file inside the folder you just create.
+4. it's done
+
+## Files Arrangement Benchmark
 
 Here is the test, where I take the time it takes to create the same Radio using the 3 different Files Arrangement
 ```
