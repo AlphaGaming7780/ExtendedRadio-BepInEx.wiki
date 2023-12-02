@@ -26,7 +26,7 @@ Once you find this folder you can, either create a [RadioNetwork](https://github
 
 # Radio Mod
 
-If you don't know how to create a mod, join one or the two discord mentioned in the [Community](https://github.com/AlphaGaming7780/ExtendedRadio#community) and asked people how to it.
+If you don't know how to create a mod, join one or the two discord mentioned in the [Community](https://github.com/AlphaGaming7780/ExtendedRadio#community) and asked people how to do it.
 
 
 # Create a Radio Network
