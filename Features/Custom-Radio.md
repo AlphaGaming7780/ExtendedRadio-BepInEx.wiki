@@ -163,7 +163,7 @@ I recommend you to add your audio file in the same folder where it's located `Se
 So you only need to write the name of the file.ogg inside `PathToSong` propriety.
 
 ## Files hierarchy
-<img src="image.png" width="256">
+<img src="Images/FS for NRPP.png" width="256">
 
 _Made by CityRat_
 
