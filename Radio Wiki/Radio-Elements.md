@@ -8,7 +8,7 @@ The Radio Network can be see has a countainer for radio, In game, it is the two 
     "nameId": "My Network",
     "description": "A custom Network",
     "descriptionId": "A custom Network",
-    "icon": "coui://extendedradio/CustomRadio/TestNetwork/icon.svg",
+    "icon": "coui://extendedradio/resources/DefaultIcon.svg",
     "allowAds": true
 }
 ```
@@ -21,18 +21,18 @@ The name propiety is special, it's not the actual name of the network, it acte m
 ### nameid
 The nameid propitey is the display name of the network in game, need to be a string.
 
-But here is the explanation for the value:
-- `extendedradio`: you can see this as an ID, is see for my mod, if you use a Radio Mod you need to us the ID of your mod.
-- `CustomRadio` is the folder `CustomRadio` in my mod.
-- `TestNetwork` is the folder that contain the JSON file for the Network and the icon.
-- `icon.svg` The name and the extension of the icon.
-
 ### description
 
 ### descriptionid
 
 ### icon
 The path to the icon of the Radio Network, is value depend of your mod, if yous use a Personal Radio or a Radio Mod
+
+But here is the explanation for the value:
+- `extendedradio`: you can see this as an ID, is see for my mod, if you use a Radio Mod you need to us the ID of your mod.
+- `CustomRadio` is the folder `CustomRadio` in my mod.
+- `TestNetwork` is the folder that contain the JSON file for the Network and the icon.
+- `icon.svg` The name and the extension of the icon.
 
 ### allowAds
 
@@ -57,18 +57,13 @@ Here I am going to explain eache propiety of the JSON above
 The name of the radio channel
 
 ### nameid
-The nameid propitey is the display name of the network in game, need to be a string.
-
-In this case I put the path to the default icon.
+The name of the radio channel
 
 ### description
-
-### descriptionid
 
 ### icon
 The path to the icon of the Radio Network, is value depend of your mod, if yous use a Personal Radio or a Radio Mod
 
-### allowAds
 
 
 # Program

@@ -33,13 +33,13 @@ Here are all the steps to create a custom radio network :
 1. In your working folder, you can create a new folder.
 2) Create a file named `RadioNetwork.json`, be sur the extension of the file is .json, not .txt or whatever.
 3) Inside this `RadioNetwork.json` copy/past this :
-```
+```json
 {
     "name":"",
-    "nameId": "My Network",
-    "description": "A custom Network",
-    "descriptionId": "A custom Network",
-    "icon": "coui://extendedradio/CustomRadio/TestNetwork/icon.svg",
+    "nameId": "ReplaceThisWithTheNameOfYourNetwork",
+    "description": "A small description of your network IE a tag line or moto",
+    "descriptionId": "A small description of your network IE a tag line or moto",
+    "icon": "coui://extendedradio/resources/DefaultIcon.svg",
     "allowAds": true
 }
 ```
@@ -54,22 +54,21 @@ To create a Radio Channel follow this steps:
 1) Go into the folder where you want to create your radio.
 2) create a folder, and go in.
 3) create a new file named `RadioChannel.json`.
-4) Open the file you just create and copy/past this code :
-```
+4) Open the file you just create and copy/past this code and edit as needed :
+```json
 {
-    "name": "TheNameOfYourRadio",
-    "nameId": "DoNothing",
-    "description": "TheDescriptionOfYourRadio",
+    "name": "TheNameOfYourRadioChannel",
+    "nameId": "TheNameOfYourRadioChannel",
+    "description": "TheDescriptionOfYourRadioStation",
     "icon": "coui://extendedradio/resources/DefaultIcon.svg",
-    "network": "TheNetworkOfYourRadio"
+    "network": "Public Citizen Radio" (NOTE* Must match the name of your Radio Network that you created. If you did not create one then leave this section as is.)
 }
 ```
-5) Now edit the JSON to adapte it for your radio channel, Read this : [Radio Channel Wiki](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#radio-channel)
 6) save and quit.
 
 If you want to create more Radio Channel repeat the process.
 
-Now you need to create your progrm, you can create many program as you want, for more information read [Program Wiki](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#program).
+Now you need to create your progrm, you can create as many program as you want, for more information read [Program Wiki](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#program).
 
 to create a program read : [Create The Program](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-the-program).
 
@@ -78,8 +77,8 @@ To create a program follow this steps:
 1) Go inside your radio channel folder.
 2) create a new folder, and go in.
 3) create a new file named `Program.json`.
-4) Open the file you just create and copy/past this code :
-```
+4) Open the file you just create and copy/past this code and edit as needed :
+```json
 {
     "name": "My Custom Program",
     "description": "My Custom Program",
@@ -90,10 +89,9 @@ To create a program follow this steps:
     "pairIntroOutro": false
 }
 ```
-5) Now edit the JSON to adapte it for your program, Read this : [program Wiki](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#program)
-- save and quit.
+6) Save and quit.
 
-If you want to create more program repeat the process.
+If you want to create more programs just repeat the process.
 
 Now you need to create your segment, you can create one segment for each type, for more information read [Segment Wiki](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#segment).
 
@@ -105,7 +103,7 @@ To create a segment follow this steps:
 2) create a folder (I recommend you to name the folder with the segment Type) and go inside.
 3) create a new file named `Segment.json`.
 4) Open the file you just create and copy/past this code :
-```
+```json
 {
     "type": "Playlist",
     "clips": [
