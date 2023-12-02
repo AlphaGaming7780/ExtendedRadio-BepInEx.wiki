@@ -50,11 +50,11 @@ In your mod you can add this line inside your patches files:
             }
 			
 			gameUIResourceHandler.HostLocationsMap.Add(
-                IconsResourceKey,
-                new List<string> {
-                    Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location)
-                }
-            );
+				IconsResourceKey,
+				[
+					Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location)
+				]
+			);
 
             // now this lins is going to register the directory of your radio, so the mod know they need to look at this directory to load your radio.
 
