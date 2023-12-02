@@ -10,9 +10,12 @@ The process of creating a custom radio is divided in two categories :
 # Personal Radio
 ## Introduction
 > [!IMPORTANT]
-> This Radio is for player and is not mean to be share through a mod, if you want to create a radio and share it to other player, please read the RadioMode section.
+> The goal of this radio, is for a personnal use, testing/debuging, but not to be used as a MOD, for that read [Radio Mod](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#radio-mod)
 
-This radio is unoptimized but really simple to create, to edit and give access to the basic modification.
+To create this radio you need to:
+- First, Locate the Folder named `CustomRadio` inside the plugins files, (`YourGame/BepInEx/Plugins/ExtendedRadio/CustomRadio`)
+
+Once you find this folder you can, either create a [RadioNetwork]() or a [RadioChannel]()
 
 ## Create a Radio Network
 
@@ -235,7 +238,6 @@ I recommend you to add your audio file in the same folder where it's located `Se
 So you only need to write the name of the file.ogg inside `PathToSong` propriety.
 
 ## RadioPath
-
 
 ### Create a Radio
 Here are all the steps to create a custom radio channel:
