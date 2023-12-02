@@ -164,14 +164,23 @@ So you only need to write the name of the file.ogg inside `PathToSong` propriety
 
 ## Files hierarchy
 
+
+![Made by CityRat](image.png)
+
 <details>
 <summary>Radio Elements</summary>
 
-* [Radio Network](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#radio-network)
-* Radio Channel
-* Program
-* Segment
-* AudioAsset
+My Cool Radio
+│   icon.svg
+│   RadioChannel.json
+│
+└───program1
+    │   Program.json
+    │
+    └───Playlist
+            audio1.ogg
+            audio2.ogg
+            Segment.json
 
 </details>
 
@@ -191,8 +200,8 @@ My Custom Network
         │   Program.json
         │
         └───Playlist
-                Portal 2 - Volume 1 - Track 19 - Turret Wife Serenade [Remix].ogg
-                Portal Radio DECOMPRESSED.ogg
+                audio1.ogg
+                audio2.ogg
                 Segment.json
 ```
 
