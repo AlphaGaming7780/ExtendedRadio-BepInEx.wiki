@@ -15,7 +15,7 @@ The process of creating a custom radio is divided in two categories :
 To create this radio you need to:
 - First, Locate the Folder named `CustomRadio` inside the plugins files, (`YourGame/BepInEx/Plugins/ExtendedRadio/CustomRadio`)
 
-Once you find this folder you can, either create a [RadioNetwork]() or a [RadioChannel]()
+Once you find this folder you can, either create a [RadioNetwork]() or a [RadioChannel](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#the-arrangement-of-files-for-your-radiochannel)
 
 ## Create a Radio Network
 
@@ -54,7 +54,16 @@ CustomRadio
         ...
 ```
 
-# The arrangement of files For Radio
+# The arrangement of files For your RadioChannel
+
+Before creating your RadioChannel you need to choice an arrangement of files for it.
+
+|   | [RadioJson](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#radiojson)  | [RadioJsonAndPath](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#radiopathandjson) | [RadioPath]() |
+| - | ------------- | ------------- | - |
+| Customisable | Yes  | Yes  | No | 
+| Time to create | 21ms  | 7ms  | 14ms | 
+
+(See also [Files Arrangement Benchmark](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#files-arrangement-benchmark))
 
 Your folder can have 3 different arrangement :
 - [RadioJson](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#radiojson) (Only use one big Json file to store everything's) (Not recommended, see [Files Arrangement Benchmark](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#files-arrangement-benchmark)) (v0.3.0)
@@ -65,6 +74,10 @@ Your folder can have 3 different arrangement :
 This file arrangement store all the data inside one single JSON file.
 
 ### Example of JSON file
+
+<details>
+<summary>Example</summary>
+
 ```json
 {
     "name": "RadioJson",
@@ -133,6 +146,9 @@ This file arrangement store all the data inside one single JSON file.
     ]
 }
 ```
+
+</details>
+
 ## Example of file hierarchy
 ```
 CustomRadio
