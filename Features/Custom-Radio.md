@@ -20,6 +20,8 @@ To create this radio you need to locate the Folder named `CustomRadio` inside th
 
 this folder is going to be your "working folder"
 
+IF YOU DON'T USE THE 0.3.0, GO [HERE](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#before-0.3.0)
+
 Once you find this folder you can, either create a [RadioNetwork](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-network) or a [RadioChannel](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-channel)
 
 
@@ -209,10 +211,20 @@ My Custom Network
 
 </details>
 
-## RadioPath
+# Before 0.3.0
 
-### Create a Radio
+## Create a Network
+Here are all the steps to create a custom radio Network:
+1. You can create a new folder in your working folder, the name of this folder is going to be the name of your radio network.
+3. Copy/move or create all you Radio inside this folder
+4. it's done
+5. (OPTIONAL) If you want to have a custom icon, add your icon inside the same folder you create with the name `icon.svg`
+
+
+## Create a Radio
 Here are all the steps to create a custom radio channel:
-1. You can create a new folder, the name of this folder is going to be the name of your radio channel.
+1. You can create a new folder in your working folder, the name of this folder is going to be the name of your radio channel.
 3. Place all your OGG file inside the folder you just create.
 4. it's done
+5. (OPTIONAL) If you want to have a custom icon, add your icon inside the same folder you create with the name `icon.svg`
+
