@@ -26,7 +26,8 @@ Once you find this folder you can, either create a [RadioNetwork](https://github
 
 # Radio Mod
 
-In this section you will find how to create a mod that add a custom radio, but for now the mod doesn't support that.
+If you don't know how to create a mod, join one or the two discord mentioned in the [Community](https://github.com/AlphaGaming7780/ExtendedRadio#community) and asked people how to it.
+
 
 # Create a Radio Network
 
@@ -164,7 +165,7 @@ I recommend you to add your audio file in the same folder where it's located `Se
 So you only need to write the name of the file.ogg inside `PathToSong` propriety.
 
 ## Files hierarchy
-<img src="Images/FS for NRPP.png" width="256">
+<img src="Images/FS for NRPP.jpg" width="256">
 
 _Made by CityRat_
 
