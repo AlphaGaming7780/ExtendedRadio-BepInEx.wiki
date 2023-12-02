@@ -38,6 +38,38 @@ The path to the icon of the Radio Network, is value depend of your mod, if yous 
 
 
 # Radio Channel
+The Radio Channel is the base of your radio.
+You can find the radio channel at the left of the Radio Player under the Radio Network.
+
+## The JSON Format
+```json
+{
+    "name": "My cool radio",
+    "nameId": "My cool radio",
+    "description": "My cool radio",
+    "icon": "coui://extendedradio/resources/DefaultIcon.svg",
+}
+```
+## The propieties
+Here I am going to explain eache propiety of the JSON above
+
+### name
+The name of the radio channel
+
+### nameid
+The nameid propitey is the display name of the network in game, need to be a string.
+
+In this case I put the path to the default icon.
+
+### description
+
+### descriptionid
+
+### icon
+The path to the icon of the Radio Network, is value depend of your mod, if yous use a Personal Radio or a Radio Mod
+
+### allowAds
+
 
 # Program
 
