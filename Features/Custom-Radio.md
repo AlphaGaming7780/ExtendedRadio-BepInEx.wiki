@@ -1,4 +1,5 @@
 > [!WARNING]
+> This Wiki has been made for the 0.3.0 version, which it's in Pre-release, if you use the latest version (0.2.x) go [HERE](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#before-0.3.0).
 This mod is still in development, so this wiki is maybe out of date, if you have any issue join the discord and ping me (triton_supreme).
 
 # Introduction
@@ -19,8 +20,6 @@ Thunderstore mod manger delete every Personal Radio you have, so make a Backup o
 To create this radio you need to locate the Folder named `CustomRadio` inside the plugins files, (`YourGame/BepInEx/Plugins/ExtendedRadio/CustomRadio`)
 
 this folder is going to be your "working folder"
-
-IF YOU DON'T USE THE 0.3.0, GO [HERE](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#before-0.3.0)
 
 Once you find this folder you can, either create a [RadioNetwork](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-network) or a [RadioChannel](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-channel)
 
