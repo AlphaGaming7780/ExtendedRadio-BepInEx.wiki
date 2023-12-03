@@ -30,7 +30,7 @@ I made Github with a custom radio mod [here](https://github.com/AlphaGaming7780/
 
 You can find everything you can do with this mod in the [API section](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/API).
 
-If you already have a mod, here is a code that will load all your radio/network that are inside a `CustomrRadio` folder at the root of your mod.
+If you already have a mod, here is a code that will load all your radio/network that are inside a `CustomRadio` folder at the root of your mod and make it compatible with `coui`.
 ```c#
 	[HarmonyPatch(typeof(GameManager), "InitializeThumbnails")]
     internal class GameManager_InitializeThumbnails
