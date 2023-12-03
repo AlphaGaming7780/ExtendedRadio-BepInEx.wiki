@@ -21,7 +21,7 @@ ExtendedRadio.ExtendedRadio.CallOnRadioLoad += FunctionToCall;
 > - RadioChannel: Is used when it converts/create a RadioChannel component/element, there is no program inside.
 
 ## RegisterCustomRadioDirectory
-This method add your `CustomRadio` directory to the a List. ExtendedRadio loop inside this list and load all the radio/network inside.
+This method add your `CustomRadio` directory to the a List. ExtendedRadio loop inside this list and load all the radio/network inside your folder.
 
 Example : 
 ```cs
