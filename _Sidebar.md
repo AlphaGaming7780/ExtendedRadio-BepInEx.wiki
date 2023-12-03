@@ -15,14 +15,24 @@
 
 </details>
 
+<details>
+<summary>API</summary>
+
+* [Event](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/API#event)
+* [Method](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/API#method)
+
+
+</details>
+
+
 ### Radio Wiki
 <details>
 <summary>Radio Elements</summary>
 
 * [Radio Network](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#radio-network)
-* Radio Channel
-* Program
-* Segment
-* AudioAsset
+* [Radio Channel](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#radio-channel)
+* [Program](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#program)
+* [Segment](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#segment)
+* [AudioAsset](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#audioasset)
 
 </details>

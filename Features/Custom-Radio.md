@@ -1,12 +1,12 @@
-> [!WARNING]
-> This Wiki has been made for the 0.3.0 version, which it's in Pre-release, if you use the latest version (0.2.x) go [HERE](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#before-030).
-This mod is still in development, so this wiki is maybe out of date, if you have any issue join the discord and ping me (triton_supreme).
-
 # Introduction
 
+> [!WARNING]
+> This Wiki has been made for the 0.3.0 version, which it's in Pre-release, if you use the latest version (0.2.x) go [HERE](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#before-030).  
+This mod is still in development, so this wiki is maybe out of date, if you have any issue join the discord and ping me (triton_supreme).
+
 The process of creating a custom radio is divided in two categories : 
-- [Personal Radio](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#personal-radio)
-- [Radio Mod](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#radio-mod)
+- [Personal Radio](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#personal-radio) (For personnal use)
+- [Radio Mod](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#radio-mod) (Radio inside a mod)
 
 # Personal Radio
 ## Introduction
@@ -26,8 +26,11 @@ Once you find this folder you can, either create a [RadioNetwork](https://github
 
 # Radio Mod
 
-In your mod you can add this line inside your patches files:
+I made Github with a custom radio mod [here](https://github.com/AlphaGaming7780/MyRadioMod)
 
+You can find everything you can do with this mod in the [API section](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/API).
+
+If you already have a mod, here is a code that will load all your radio/network that are inside a `CustomrRadio` folder at the root of your mod.
 ```c#
 	[HarmonyPatch(typeof(GameManager), "InitializeThumbnails")]
     internal class GameManager_InitializeThumbnails

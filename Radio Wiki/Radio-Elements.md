@@ -22,15 +22,17 @@ The name propiety is special, it's not the actual name of the network, it acte m
 The nameid propitey is the display name of the network in game, need to be a string.
 
 ### description
+The description of the Network.
 
 ### descriptionid
+The description of the Network.
 
 ### icon
 The path to the icon of the Radio Network, is value depend of your mod, if yous use a Personal Radio or a Radio Mod
 
 
 But here is the explanation for the value:
-- `extendedradio`: you can see this as an ID, is see for my mod, if you use a Radio Mod you need to us the ID of your mod.
+- `extendedradio`: you can see this as an ID, it's for my mod, if you use a Radio Mod you need to us the ID of your mod.
 - `CustomRadio` is the folder `CustomRadio` in my mod.
 - `TestNetwork` is the folder that contain the JSON file for the Network and the icon.
 - `icon.svg` The name and the extension of the icon.
@@ -54,22 +56,40 @@ You can find the radio channel at the left of the Radio Player under the Radio N
 }
 ```
 ## The propieties
-Here I am going to explain eache propiety of the JSON above
-
-### name
-The name of the radio channel
-
-### nameid
-The name of the radio channel
-
-### description
-
-### icon
-The path to the icon of the Radio Network, is value depend of your mod, if yous use a Personal Radio or a Radio Mod
-
-
+| Key | Value Type | Default Value | Description |
+| -   | -          | -             | -           |
+| name|     String | NULL | The name of the program |
+| nameId|     String | NULL | The name of the program |
+| description | String | NULL | The description of the program |
+| icon | String | NULL | The path to the icon |
 
 # Program
+
+## The JSON Format
+```json
+{
+    "name": "My Custom Program",
+    "description": "My Custom Program",
+    "icon": "coui://UIResources/Media/Radio/TheVibe.svg",
+    "startTime": "00:00",
+    "endTime": "00:00",
+    "loopProgram": true,
+    "pairIntroOutro": false
+}
+```
+
+## The Properties
+
+| Key | Value Type | Default Value | Description |
+| -   | -          | -             | -           |
+| name|     String | NULL | The name of the program |
+| description | String | NULL | The description of the program |
+| icon | String | NULL | The path to the icon |
+| startTime | String | NULL | The time when this program start, 24H format, HH:MM |
+| endTime | String | NULL | The time when this program stop, 24H format, HH:MM |
+| loopProgram | Bool | NULL | IDK |
+| pairIntroOutro | Bool | NULL | IDK |
+
 
 # Segment
 
@@ -91,7 +111,7 @@ The segment is an essential compoent of the radio, he store all the Audio Asset 
 Here I am going to explain eache propiety of the JSON above
 
 ### type
-The type is the element that say what is this segment for, like Playlit or Comercial, here is all the available type: 
+The type is the element that say what is this segment for, like Playlit or Commercial, here is all the available type: 
 
 ```
 {
@@ -115,7 +135,7 @@ This Clips store two [Audio Asset](https://github.com/AlphaGaming7780/ExtendedRa
 ```json
     "clips": [
         {
-            "PathToSong": "Portal 2 - Volume 1 - Track 19 - Turret Wife Serenade [Remix].ogg",
+            "PathToSong": "MyAudioFile1.ogg",
             "Title": null,
             "Album": null,
             "Artist": null,
@@ -133,7 +153,7 @@ This Clips store two [Audio Asset](https://github.com/AlphaGaming7780/ExtendedRa
             "fadeoutTime": 1
         },
         {
-            "PathToSong": "Portal Radio DECOMPRESSED.ogg",
+            "PathToSong": "MyAudioFile2.ogg",
             "Title": null,
             "Album": null,
             "Artist": null,
