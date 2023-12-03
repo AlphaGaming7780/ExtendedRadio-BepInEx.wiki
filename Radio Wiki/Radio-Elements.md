@@ -12,7 +12,7 @@ The Radio Network can be see has a countainer for radio, In game, it is the two 
     "allowAds": true
 }
 ```
-## The propieties
+## The properties
 Here I am going to explain eache propiety of the JSON above
 
 ### name
@@ -55,7 +55,7 @@ You can find the radio channel at the left of the Radio Player under the Radio N
     "icon": "coui://extendedradio/resources/DefaultIcon.svg",
 }
 ```
-## The propieties
+## The properties
 | Key | Value Type | Default Value | Description |
 | -   | -          | -             | -           |
 | name|     String | NULL | The name of the program |
@@ -78,7 +78,7 @@ You can find the radio channel at the left of the Radio Player under the Radio N
 }
 ```
 
-## The Properties
+## The properties
 
 | Key | Value Type | Default Value | Description |
 | -   | -          | -             | -           |
@@ -107,7 +107,7 @@ The segment is an essential compoent of the radio, he store all the Audio Asset 
     "clipsCap": 2
 }
 ```
-## The propieties
+## The properties
 Here I am going to explain eache propiety of the JSON above
 
 ### type
