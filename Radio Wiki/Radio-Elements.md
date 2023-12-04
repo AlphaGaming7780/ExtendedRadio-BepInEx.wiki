@@ -80,7 +80,6 @@ The segment is an essential compoent of the radio, he store all the Audio Asset 
 ```json
 {
     "type": "Playlist",
-    "clips": [],
     "tags": [
         "type:Music",
         "radio channel:TestRadio"
@@ -89,82 +88,55 @@ The segment is an essential compoent of the radio, he store all the Audio Asset 
 }
 ```
 ## The properties
-Here I am going to explain eache propiety of the JSON above
-
-### type
-The type is the element that say what is this segment for, like Playlit or Commercial, here is all the available type: 
-
-```
-{
-    Playlist,
-    Talkshow,
-    PSA,
-    Weather,
-    News,
-    Commercial,
-    Emergency
-}
-```
-
-### clips
-This propiety store all the [Audio Asset](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#audioasset)
-
-<details>
-<summary>Example</summary>
-
-This Clips store two [Audio Asset](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#audioasset).
-```json
-    "clips": [
-        {
-            "PathToSong": "MyAudioFile1.ogg",
-            "Title": null,
-            "Album": null,
-            "Artist": null,
-            "Type": null,
-            "Brand": null,
-            "RadioStation": null,
-            "RadioChannel": null,
-            "PSAType": null,
-            "AlertType": null,
-            "NewsType": null,
-            "WeatherType": null,
-            "loopStart": -1,
-            "loopEnd": -1,
-            "alternativeStart": -1,
-            "fadeoutTime": 1
-        },
-        {
-            "PathToSong": "MyAudioFile2.ogg",
-            "Title": null,
-            "Album": null,
-            "Artist": null,
-            "Type": null,
-            "Brand": null,
-            "RadioStation": null,
-            "RadioChannel": null,
-            "PSAType": null,
-            "AlertType": null,
-            "NewsType": null,
-            "WeatherType": null,
-            "loopStart": -1,
-            "loopEnd": -1,
-            "alternativeStart": -1,
-            "fadeoutTime": 1
-        }
-    ],
-```
-
-</details>
-
-### tags
-
-IDK, The game add this tag, maybe it's useless
-
-### clipsCap
-
-The clips cap it's the amount of AudioAsset to loads when the game want plays this segment.
-
-When the game want to load this segment is going to randomly take the clipsCap of AudioAsset from is clips.
-
+| Key | Value Type | Default Value | Description |
+| -   | -          | -             | -           |
+| type | String | NULL | The possible type are : `Playlist`, `Talkshow`, `PSA`, `Weather`, `News`, `Commercial` and `Emergency`.|
+| tags | String[] | NULL |  |
+| clipsCap | String | NULL | The clipscap it's the amount of AudioAsset to loads when the game want plays this segment. When the game wants to load this segment is going to randomly take the clipsCap amount of AudioAsset from all. |
 
 # AudioAsset
+
+The AudioAsset is an essential compoent of the radio, he let you override the date of your audio file.
+
+## The JSON Format
+```json
+{
+    "SongName": "MyCoolSong.ogg",
+    "Title": null,
+    "Album": null,
+    "Artist": null,
+    "Type": null,
+    "Brand": null,
+    "RadioStation": null,
+    "RadioChannel": null,
+    "PSAType": null,
+    "AlertType": null,
+    "NewsType": null,
+    "WeatherType": null,
+    "loopStart": -1,
+    "loopEnd": -1,
+    "alternativeStart": -1,
+    "fadeoutTime": 1
+}
+```
+## The properties
+| Key | Value Type | Default Value | Description |
+| -   | -          | -             | -           |
+| SongName | String | NULL | The name of the file. |
+| Title | String[] | NULL | |
+| Album | String | NULL |  |
+| Artist | String | NULL |  |
+| Type | String | NULL |  |
+| Brand | String | NULL |  |
+| RadioStation | String | NULL | The RadioStation/RadioNetwork where this AudioAsset play. |
+| RadioChannel | String | NULL | The RadioChannel where this AudioAsset play. |
+| PSAType | String | NULL |  |
+| AlertType | String | NULL |  |
+| NewsType | String | NULL |  |
+| WeatherType | String | NULL |  |
+| loopStart | Int | -1 |  |
+| loopEnd | Int | -1 |  |
+| alternativeStart | Int | -1 |  |
+| fadeoutTime | Int | -1 |  |
+
+

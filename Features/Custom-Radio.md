@@ -150,61 +150,48 @@ To create a segment follow this steps:
 ```json
 {
     "type": "Playlist",
-    "clips": [
-        {
-            "PathToSong": "Path To Your Song starting from the folder where this file is in",
-            "Title": "MySong1",
-            "Album": null,
-            "Artist": null,
-            "Type": null,
-            "Brand": null,
-            "RadioStation": null,
-            "RadioChannel": null,
-            "PSAType": null,
-            "AlertType": null,
-            "NewsType": null,
-            "WeatherType": null,
-            "loopStart": -1,
-            "loopEnd": -1,
-            "alternativeStart": -1,
-            "fadeoutTime": 1
-        },
-        {
-            "PathToSong": "Path To Your Song 2 starting from the folder where this file is in",
-            "Title": "MySong2",
-            "Album": null,
-            "Artist": null,
-            "Type": null,
-            "Brand": null,
-            "RadioStation": null,
-            "RadioChannel": null,
-            "PSAType": null,
-            "AlertType": null,
-            "NewsType": null,
-            "WeatherType": null,
-            "loopStart": -1,
-            "loopEnd": -1,
-            "alternativeStart": -1,
-            "fadeoutTime": 1
-        }
-    ],
     "tags": [],
     "clipsCap": 2
 }
 ```
-5) Now edit the JSON to adapte it for your segment, Read this : [segment Wiki](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#segment)
+5) Now edit the JSON to adapte it for your segment, Read the [segment Wiki](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#segment)
 6) save and quit.
 
 If you want to create more segment repeat the process.
 
 To add audio files read : [Add Audio Files](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#add-audio-files)
 
-## Add Audio Files
+## AudioAsset, Add Audio Files
 
-Add all your audio file inside the segment folder you just create a the previous stage.
+To add audio file, you can follow these steps:
+1) Go inside your segment folder.
+2) create a folder. You can create a folder for each of your audio file or add all your audio file into one folder.
+3) In this folder place the audio file you want.
+4) For each audio file, create a .JSON (I recommend you to have the same name file for your JSON and the audio file.)
+4) Open the file you just create and copy/past this :
+```json
+{
+    "SongName": "MyCoolSong.ogg",
+    "Title": null,
+    "Album": null,
+    "Artist": null,
+    "Type": null,
+    "Brand": null,
+    "RadioStation": null,
+    "RadioChannel": null,
+    "PSAType": null,
+    "AlertType": null,
+    "NewsType": null,
+    "WeatherType": null,
+    "loopStart": -1,
+    "loopEnd": -1,
+    "alternativeStart": -1,
+    "fadeoutTime": 1
+}
+```
+5) Now edit the JSON to adapte it for your AudioAsset, Read the [AudioAsset Wiki](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#audioasset).
+6) save and quit.
 
-I recommend you to add your audio file in the same folder where it's located `Segment.json` file you create at the previous stage.
-So you only need to write the name of the file.ogg inside `PathToSong` propriety.
 
 ## Files hierarchy
 <img src="Images/FS for NRPP.jpg" width="1024">
