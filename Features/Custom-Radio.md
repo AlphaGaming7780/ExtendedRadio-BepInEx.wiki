@@ -18,7 +18,7 @@ Thunderstore mod manger delete every Personal Radio you have, so make a Backup o
 > The goal of this radio, is for a personnal use, testing/debuging, but not to be used as a MOD, for that read [Radio Mod](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#radio-mod)
 
 > [!NOTE] 
-> If you only want to create a radio with music easly and rapidly, I recommand you to use this methode, [before 0.3.0 methode](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#before-030).
+> If you only want to create a radio with music easly and rapidly, I recommand you to use this method, [before 0.3.0 method](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#before-030).
 
 To create this radio you need to locate the Folder named `CustomRadio` inside the plugins files, (`YourGame/BepInEx/Plugins/ExtendedRadio/CustomRadio`)
 
@@ -271,7 +271,7 @@ CustomRadio
 
 # Before 0.3.0
 
-This methode is the easieir and the fastest, and give you a bit of customisation.
+This method is the easieir and the fastest, and give you a bit of customisation.
 
 ## Create a Network
 Here are all the steps to create a custom radio Network:
