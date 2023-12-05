@@ -17,6 +17,9 @@ Thunderstore mod manger delete every Personal Radio you have, so make a Backup o
 > [!IMPORTANT]
 > The goal of this radio, is for a personnal use, testing/debuging, but not to be used as a MOD, for that read [Radio Mod](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#radio-mod)
 
+> [!NOTE] 
+> If you only want to create a radio with music easly and rapidly, I recommand you to use this methode, [before 0.3.0 methode](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#before-030).
+
 To create this radio you need to locate the Folder named `CustomRadio` inside the plugins files, (`YourGame/BepInEx/Plugins/ExtendedRadio/CustomRadio`)
 
 this folder is going to be your "working folder"
@@ -105,10 +108,12 @@ To create a Radio Channel follow this steps:
     "nameId": "TheNameOfYourRadioChannel",
     "description": "TheDescriptionOfYourRadioStation",
     "icon": "coui://extendedradio/resources/DefaultIcon.svg",
-    "network": "Public Citizen Radio" (NOTE* Must match the name of your Radio Network that you created. If you did not create one then leave this section as is.)
+    "network": "Public Citizen Radio" 
 }
 ```
 6) save and quit.
+
+<!-- (NOTE* Must match the name of your Radio Network that you created. If you did not create one then leave this section as is.) -->
 
 If you want to create more Radio Channel repeat the process.
 
@@ -120,7 +125,7 @@ to create a program read : [Create The Program](https://github.com/AlphaGaming77
 To create a program follow this steps:
 1) Go inside your radio channel folder.
 2) create a new folder, and go in.
-3) create a new file named `Program.json`.
+3) (OPTIONAL) If you want more customization option, create a new file named `Program.json`.
 4) Open the file you just create and copy/past this code and edit as needed :
 ```json
 {
@@ -144,8 +149,8 @@ to create a segment read : [Create The Segment](https://github.com/AlphaGaming77
 ## Create The Segment
 To create a segment follow this steps:
 1) Go inside your program folder.
-2) create a folder, name it with your segment type and go inside.
-3) create a new file named `Segment.json`.
+2) create a folder, name it with the segment [type](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#the-properties-3) and go inside.
+3) (OPTIONAL) If you want more customization option, create a new file named `Segment.json`.
 4) Open the file you just create and copy/past this code :
 ```json
 {
@@ -167,8 +172,8 @@ To add audio file, you can follow these steps:
 1) Go inside your segment folder.
 2) create a folder. You can create a folder for each of your audio file or add all your audio file into one folder.
 3) In this folder place the audio file you want.
-4) For each audio file, create a .JSON (I recommend you to have the same name file for your JSON and the audio file.)
-4) Open the file you just create and copy/past this :
+4) (OPTIONAL) If you want more customization option, for each audio file, create a .JSON with the name of the audioclip you want to customize.
+5) Open the file you just create and copy/past this :
 ```json
 {
     "SongName": "MyCoolSong.ogg",
@@ -238,9 +243,35 @@ My Custom Network
                 Segment.json
 ```
 
+
+CustomRadio
+└───TestNetwork
+    │   icon.svg
+    │   RadioNetwork.json
+    │
+    └───JsonAndPath
+        │   icon.svg
+        │   RadioChannel.json
+        │
+        └───program1
+            │   Program.json
+            │
+            └───Playlist
+                │   Segment.json
+                │
+                ├───Portal - Turret Wife Serenade
+                │       Portal 2 - Turret wife.json
+                │       Portal 2 - Volume 1 - Track 19 - Turret Wife Serenade [Remix].ogg
+                │
+                └───Portal Radio
+                         Portal Radio DECOMPRESSED.ogg
+                         Portal Radio.json
+
 </details> -->
 
 # Before 0.3.0
+
+This methode is the easieir and the fastest, and give you a bit of customisation.
 
 ## Create a Network
 Here are all the steps to create a custom radio Network:
@@ -248,7 +279,18 @@ Here are all the steps to create a custom radio Network:
 3. Copy/move or create all you Radio inside this folder
 4. it's done
 5. (OPTIONAL) If you want to have a custom icon, add your icon inside the same folder you create with the name `icon.svg`
-
+6. (OPTIONAL) IF you want more customization, you can create a JSON file named `RadioNetwork.json`, open it and copy/past this code : 
+```json
+{
+    "name": "",
+    "nameId": "My Network",
+    "description": "A custom Network",
+    "descriptionId": "A custom Network",
+    "icon": "coui://extendedradio/resources/DefaultIcon.svg",
+    "allowAds": true
+}
+```
+If you want more information about this code, [Radio Network Wiki](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#radio-network)
 
 ## Create a Radio
 Here are all the steps to create a custom radio channel:
@@ -256,4 +298,13 @@ Here are all the steps to create a custom radio channel:
 3. Place all your OGG file inside the folder you just create.
 4. it's done
 5. (OPTIONAL) If you want to have a custom icon, add your icon inside the same folder you create with the name `icon.svg`
-
+6. (OPTIONAL) IF you want more customization, you can create a JSON file named `RadioChannel.json`, open it and copy/past this code : 
+```json
+{
+    "name": "My cool radio",
+    "nameId": "My cool radio",
+    "description": "My cool radio",
+    "icon": "coui://extendedradio/resources/DefaultIcon.svg",
+}
+```
+If you want more information about this code, [Radio Channel Wiki](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#radio-channel)
