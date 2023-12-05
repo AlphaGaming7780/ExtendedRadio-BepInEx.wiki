@@ -6,7 +6,7 @@
 <details>
 <summary>Customs Radio</summary>
 
-* [How to create a personalized/custom radio ?](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#how-to-create-a-custom-radio-)
+* [How to create a personalized/custom radio ?](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#how-to-create-a-personalizedcustom-radio-)
 * [Personal Radio](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#personal-radio)
 * [Radio Mod](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#personal-radio)
 * [Create a RadioNetwork](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-network)
