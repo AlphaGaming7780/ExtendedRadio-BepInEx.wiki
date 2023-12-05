@@ -4,36 +4,29 @@
 > This Wiki has been made for the 0.3.0 version, which it's in Pre-release, if you use the latest version (0.2.x) go [HERE](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#before-030).  
 This mod is still in development, so this wiki is maybe out of date, if you have any issue join the discord and ping me (triton_supreme).
 
-The process of creating a custom radio is divided in two categories : 
-- [Personal Radio](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#personal-radio) (For personnal use)
-- [Radio Mod](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#radio-mod) (Radio inside a mod)
-
-# Personal Radio
-## Introduction
-
-> [!WARNING]
-Thunderstore mod manger delete every Personal Radio you have, so make a Backup of your files or create a [Radio Mod](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#radio-mod)
+> [!NOTE] 
+> If you only want to create a radio with music easly and rapidly, I recommand you to use this method, [before 0.3.0 method](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#before-030), but it's not recommended for big radio with a lot of file and mod.
 
 > [!IMPORTANT]
-> The goal of this radio, is for a personnal use, testing/debuging, but not to be used as a MOD, for that read [Radio Mod](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#radio-mod)
+> There is two folder where you can put your RadioChannel and RadioNetwork :
+> - `BepInEx/plugins/ExtendedRadio/CustomRadios`, this folder is for personal radio and if you use Thunderstorm Mod Manager you can't use it, because TMM delete everything when it updates the mod.
+> - `BepInEx/plugins/ExtendedRadio_mods/CustomRadios` these folders might not exist, but if you create them, it will work. This folder can be used by everyone, for everything's.
 
-> [!NOTE] 
-> If you only want to create a radio with music easly and rapidly, I recommand you to use this method, [before 0.3.0 method](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#before-030), but it's not recommended for big radio with a lot of file.
+To create a custom radio there is two way : 
+- Before the 0.3.0, Easy, Fast, less customization
+- After the 0.3.0, a bit harder, a bit slower, 100% customization
 
-To create this radio you need to locate the Folder named `CustomRadio` inside the plugins files, (`YourGame/BepInEx/Plugins/ExtendedRadio/CustomRadio`)
+If you chose before 0.3.0, you can simply go [HERE](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#before-030).
 
-this folder is going to be your "working folder"
-
-Once you find this folder you can, either create a [RadioNetwork](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-network) or a [RadioChannel](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-channel)
-
+If you chose after 0.3.0, you can either create a [RadioNetwork](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-network) or a [RadioChannel](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-channel)
 
 # Radio Mod
 
-I made Github with a custom radio mod [here](https://github.com/AlphaGaming7780/MyRadioMod)
+If you just want to create a radio/network and share it trough mod, you can simply zip your radio/network and share it. But say to people they need to install this mod and install your mod inside this folder : `BepInEx/plugins/ExtendedRadio_mods/CustomRadios`.
 
-You can find everything you can do with this mod in the [API section](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/API).
+This mod also have an API, which let mod communicate with it. You can find everything you can do with this API in the [API section](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/API).
 
-If you already have a mod, here is a code that will load all your radio/network that are inside a `CustomRadio` folder at the root of your mod and make it compatible with `coui`.
+If you already have a mod, here is a code that will load all your radio/network that are inside a `CustomRadios` folder at the root of your mod and make it compatible with `coui`.
 ```c#
 	[HarmonyPatch(typeof(GameManager), "InitializeThumbnails")]
     internal class GameManager_InitializeThumbnails
@@ -66,13 +59,12 @@ If you already have a mod, here is a code that will load all your radio/network 
 
             // Change the CustomRadio to the name of the folder where you are going to place/create your Network/RadioChannel
 
-            ExtendedRadio.ExtendedRadio.RegisterCustomRadioDirectory(Path.Combine(Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location), "CustomRadio"));
+            ExtendedRadio.ExtendedRadio.RegisterCustomRadioDirectory(Path.Combine(Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location), "CustomRadios"));
 		}
 	}
 ```
 
 If you don't know how to create a mod, join one or the two discord mentioned in the [Community](https://github.com/AlphaGaming7780/ExtendedRadio#community) and asked people how to do it. There is also a lot of mod template for C:S2.
-
 
 # Create a Radio Network
 
@@ -272,6 +264,9 @@ CustomRadio
 # Before 0.3.0
 
 This method is the easieir and the fastest, and give you a bit of customisation.
+
+> [!NOTE]
+> You are not obliged to create a Network, you can just create a radio inside the CustomRadios folder, and your radio will be inside the `Public Citizen Radio` network.
 
 ## Create a Network
 Here are all the steps to create a custom radio Network:
