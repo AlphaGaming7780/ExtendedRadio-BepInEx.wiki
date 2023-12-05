@@ -1,4 +1,4 @@
-# Introduction
+# How to create a custom radio ?
 
 > [!WARNING]
 > This Wiki has been made for the 0.3.0 version, which it's in Pre-release, if you use the latest version (0.2.x) go [HERE](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#before-030).  
