@@ -5,10 +5,7 @@
 This mod is still in development, so this wiki is maybe out of date, if you have any issue join the discord and ping me (triton_supreme).
 
 > [!NOTE] 
-> If you only want to create a radio with music easly, I recommend that you use this method, before 0.3.0 method, but tthis method is not recommended for big radio with a lot of files and mods.
-
-
-<!-- > If you only want to create a radio with music easly and rapidly, I recommand you to use this method, [before 0.3.0 method](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#before-030), but it's not recommended for big radio with a lot of file and mod. -->
+> If you only want to create a radio with music easly, I recommend that you use this method, [before 0.3.0 method](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#before-030), but tthis method is not recommended for big radio with a lot of files and mods.
 
 > [!IMPORTANT]
 > There are two folder where you can put your RadioChannel and RadioNetwork : 
