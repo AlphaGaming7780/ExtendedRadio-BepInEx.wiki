@@ -5,6 +5,7 @@ Welcome to the ExtendedRadio wiki!
 - [API](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/API)
 
 # Mod Wiki
+## JSON Wiki
 * [Radio Network](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#radio-network)
 * [Radio Channel](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#radio-channel)
 * [Program](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#program)
