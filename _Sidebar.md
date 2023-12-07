@@ -25,7 +25,7 @@
 </details>
 
 
-### Radio Wiki
+### Mod Wiki
 <details>
 <summary>Radio Elements</summary>
 
