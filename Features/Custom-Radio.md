@@ -1,8 +1,7 @@
 # How to create a personalized/custom radio ?
 
 > [!WARNING]
-> This Wiki has been made for the 0.3.0 version, which it's in Pre-release, if you use the latest version (0.2.x) go [HERE](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#before-030).  
-This mod is still in development, so this wiki is maybe out of date, if you have any issue join the discord and ping me (triton_supreme).
+> This mod is still in development, so this wiki is maybe out of date, if you have any issue join the discord and ping me (triton_supreme).
 
 > [!NOTE] 
 > If you only want to create a radio with music easly, I recommend that you use this method, [before 0.3.0 method](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#before-030), but tthis method is not recommended for big radio with a lot of files and mods.
@@ -13,8 +12,8 @@ This mod is still in development, so this wiki is maybe out of date, if you have
 > - `BepInEx/plugins/ExtendedRadio_mods/CustomRadios` these folders might not exist, but if you create them, it will work. This folder can be used by everyone.
 
 To create a custom radio there are two ways :
-- Before the 0.3.0, Easy, Fast, with less customization, and
-- after the 0.3.0, a bit harder, a bit slower, 100% customization
+- Before the 0.3.0, Easy, Fast, with less customization.
+- After the 0.3.0, a bit harder, a bit slower, 100% customization.
 
 If you chose before 0.3.0, you can simply go [HERE](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#before-030).
 
