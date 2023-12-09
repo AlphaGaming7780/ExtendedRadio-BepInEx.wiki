@@ -25,11 +25,11 @@ If you chose after 0.3.0, you can either create a [RadioNetwork](https://github.
 
 First you need to create your radio/network, you can create [RadioNetwork](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-network) or a [RadioChannel](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-channel).
 
-Once you create your radio/network, you can zip the CustomRadios folder, and save it somewhere for later. You need to zip it because Thunderstore mod manager destroy the file structure when installing mod.
+Once you create your radio/network, you can zip the CustomRadios folder, and add it at the root of your mod. You need to zip it because Thunderstore mod manager destroy the file structure when installing mod.
 
 Now you need to create a mod, you can dowload this template made by [Captain-Of-Coit here](https://github.com/Captain-Of-Coit/cities-skylines-2-mod-template).
 
-Once you setup the mod correctly, you need to add the code to load the icon for your radio/network, to unzip your radio/network (remeber you zip it before) and the code that load your radio into the game.
+Once you setup the mod correctly, you need to add the code to load the icon for your radio/network, to unzip your radio/network and the code that load your radio into the game.
 
 Here there is an exemple code to add in your patch file :  
 <details>
