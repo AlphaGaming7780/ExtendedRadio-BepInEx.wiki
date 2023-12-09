@@ -21,47 +21,67 @@ If you chose after 0.3.0, you can either create a [RadioNetwork](https://github.
 
 # Radio Mod
 
-If you just want to create a radio/network and share it, you can simply zip your radio/network and share it. But let the users know they need to install this mod and install your mod inside this folder : `BepInEx/plugins/ExtendedRadio_mods/CustomRadios`.
+<!-- If you just want to create a radio/network and share it, you can simply zip your radio/network and share it. But let the users know they need to install this mod and install your mod inside this folder : `BepInEx/plugins/ExtendedRadio_mods/CustomRadios`. -->
+
+First you need to create your radio/network, you can create [RadioNetwork](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-network) or a [RadioChannel](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-channel).
+
+Once you create your radio/network, you can zip the CustomRadios folder, and save it somewhere for later. You need to zip it because Thunderstore mod manager destroy the file structure when installing mod.
+
+Now you need to create a mod, you can dowload this template made by [Captain-Of-Coit here](https://github.com/Captain-Of-Coit/cities-skylines-2-mod-template).
+
+Once you setup the mod correctly, you need to add the code to load the icon for your radio/network, to unzip your radio/network (remeber you zip it before) and the code that load your radio into the game.
+
+Here there is an exemple code to add in your patch file :  
+<details>
+<summary>Example Code for patches</summary>
+
+```c#
+[HarmonyPatch(typeof(GameManager), "InitializeThumbnails")]
+internal class GameManager_InitializeThumbnails
+{	
+
+	static readonly string pathToZip = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location)+"\\CustomRadios.zip";
+	static readonly string PathToCustomRadios = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location)+"\\CustomRadios";
+
+	static readonly string IconsResourceKey = $"{MyPluginInfo.PLUGIN_NAME.ToLower()}";
+
+	public static readonly string COUIBaseLocation = $"coui://{IconsResourceKey}";
+
+	static void Prefix(GameManager __instance)
+	{	
+		if(File.Exists(pathToZip)) {
+			ZipFile.ExtractToDirectory(pathToZip, Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location));
+			File.Delete(pathToZip);
+		}
+
+		// This code add your custom .svg into the game "database", so now you can use "coui://your_assembly_name_to_lower/path_to_image.svg"
+
+		var gameUIResourceHandler = (GameUIResourceHandler)GameManager.instance.userInterface.view.uiSystem.resourceHandler;
+		
+		if (gameUIResourceHandler == null)
+		{
+			Debug.LogError("Failed retrieving GameManager's GameUIResourceHandler instance, exiting.");
+			return;
+		}
+		
+		gameUIResourceHandler.HostLocationsMap.Add(
+			IconsResourceKey,
+			[
+				Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location)
+			]
+		);
+
+		// now this lins is going to register the directory of your radio, so the mod know they need to look at this directory to load your radio.
+
+		ExtendedRadio.ExtendedRadio.RegisterCustomRadioDirectory(PathToCustomRadios);
+
+	}
+}
+```
+
+</details>
 
 This mod also have an API, which let mod communicate with it. You can find everything you can do with this API in the [API section](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/API).
-
-If you already have a mod, here is a code that will load all your radio/network that are inside a `CustomRadios` folder at the root of your mod and make it compatible with `coui`.
-```c#
-	[HarmonyPatch(typeof(GameManager), "InitializeThumbnails")]
-    internal class GameManager_InitializeThumbnails
-    {	
-		static readonly string IconsResourceKey = $"{MyPluginInfo.PLUGIN_NAME.ToLower()}";
-
-		public static readonly string COUIBaseLocation = $"coui://{IconsResourceKey}";
-
-        static void Prefix(GameManager __instance)
-        {		
-
-            // This code add your custom .svg into the game "database", so now you can use "coui://your_assembly_name_to_lower/path_to_image.svg"
-
-			var gameUIResourceHandler = (GameUIResourceHandler)GameManager.instance.userInterface.view.uiSystem.resourceHandler;
-            
-			if (gameUIResourceHandler == null)
-            {
-                Debug.LogError("Failed retrieving GameManager's GameUIResourceHandler instance, exiting.");
-                return;
-            }
-			
-			gameUIResourceHandler.HostLocationsMap.Add(
-				IconsResourceKey,
-				[
-					Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location)
-				]
-			);
-
-            // now this lins is going to register the directory of your radio, so the mod know they need to look at this directory to load your radio.
-
-            // Change the CustomRadio to the name of the folder where you are going to place/create your Network/RadioChannel
-
-            ExtendedRadio.ExtendedRadio.RegisterCustomRadioDirectory(Path.Combine(Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location), "CustomRadios"));
-		}
-	}
-```
 
 If you don't know how to create a mod, join one or the two discord mentioned in the [Community](https://github.com/AlphaGaming7780/ExtendedRadio#community) and asked people how to do it. There is also a lot of mod template for C:S2.
 
@@ -73,12 +93,12 @@ Here are all the steps to create a custom radio network :
 3) Inside this `RadioNetwork.json` copy/past this :
 ```json
 {
-    "name":"",
-    "nameId": "ReplaceThisWithTheNameOfYourNetwork",
-    "description": "A small description of your network IE a tag line or moto",
-    "descriptionId": "A small description of your network IE a tag line or moto",
-    "icon": "coui://extendedradio/resources/DefaultIcon.svg",
-    "allowAds": true
+	"name":"",
+	"nameId": "ReplaceThisWithTheNameOfYourNetwork",
+	"description": "A small description of your network IE a tag line or moto",
+	"descriptionId": "A small description of your network IE a tag line or moto",
+	"icon": "coui://extendedradio/resources/DefaultIcon.svg",
+	"allowAds": true
 }
 ```
 4) Now edit the JSON to adapte it for your Network, Read this : [Radio Network Wiki](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#radio-network)
@@ -99,11 +119,11 @@ To create a Radio Channel follow this steps:
 4) Open the file you just create and copy/past this code and edit as needed :
 ```json
 {
-    "name": "TheNameOfYourRadioChannel",
-    "nameId": "TheNameOfYourRadioChannel",
-    "description": "TheDescriptionOfYourRadioStation",
-    "icon": "coui://extendedradio/resources/DefaultIcon.svg",
-    "network": "Public Citizen Radio" 
+	"name": "TheNameOfYourRadioChannel",
+	"nameId": "TheNameOfYourRadioChannel",
+	"description": "TheDescriptionOfYourRadioStation",
+	"icon": "coui://extendedradio/resources/DefaultIcon.svg",
+	"network": "Public Citizen Radio" 
 }
 ```
 6) save and quit.
@@ -124,13 +144,13 @@ To create a program follow this steps:
 4) Open the file you just create and copy/past this code and edit as needed :
 ```json
 {
-    "name": "My Custom Program",
-    "description": "My Custom Program",
-    "icon": "coui://extendedradio/resources/DefaultIcon.svg",
-    "startTime": "00:00",
-    "endTime": "00:00",
-    "loopProgram": true,
-    "pairIntroOutro": false
+	"name": "My Custom Program",
+	"description": "My Custom Program",
+	"icon": "coui://extendedradio/resources/DefaultIcon.svg",
+	"startTime": "00:00",
+	"endTime": "00:00",
+	"loopProgram": true,
+	"pairIntroOutro": false
 }
 ```
 6) Save and quit.
@@ -149,9 +169,9 @@ To create a segment follow this steps:
 4) Open the file you just create and copy/past this code :
 ```json
 {
-    "type": "Playlist",
-    "tags": [],
-    "clipsCap": 2
+	"type": "Playlist",
+	"tags": [],
+	"clipsCap": 2
 }
 ```
 5) Now edit the JSON to adapte it for your segment, Read the [segment Wiki](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#segment)
@@ -171,22 +191,22 @@ To add audio file, you can follow these steps:
 5) Open the file you just create and copy/past this :
 ```json
 {
-    "SongName": "MyCoolSong.ogg",
-    "Title": null,
-    "Album": null,
-    "Artist": null,
-    "Type": null,
-    "Brand": null,
-    "RadioStation": null,
-    "RadioChannel": null,
-    "PSAType": null,
-    "AlertType": null,
-    "NewsType": null,
-    "WeatherType": null,
-    "loopStart": -1,
-    "loopEnd": -1,
-    "alternativeStart": -1,
-    "fadeoutTime": 1
+	"SongName": "MyCoolSong.ogg",
+	"Title": null,
+	"Album": null,
+	"Artist": null,
+	"Type": null,
+	"Brand": null,
+	"RadioStation": null,
+	"RadioChannel": null,
+	"PSAType": null,
+	"AlertType": null,
+	"NewsType": null,
+	"WeatherType": null,
+	"loopStart": -1,
+	"loopEnd": -1,
+	"alternativeStart": -1,
+	"fadeoutTime": 1
 }
 ```
 5) Now edit the JSON to adapte it for your AudioAsset, Read the [AudioAsset Wiki](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#audioasset).
@@ -207,12 +227,12 @@ My Cool Radio
 │   RadioChannel.json
 │
 └───program1
-    │   Program.json
-    │
-    └───Playlist
-            audio1.ogg
-            audio2.ogg
-            Segment.json
+	│   Program.json
+	│
+	└───Playlist
+			audio1.ogg
+			audio2.ogg
+			Segment.json
 ```
 
 </details>
@@ -226,41 +246,41 @@ My Custom Network
 │   RadioNetwork.json
 │
 └───My Cool Radio
-    │   icon.svg
-    │   RadioChannel.json
-    │
-    └───program1
-        │   Program.json
-        │
-        └───Playlist
-                audio1.ogg
-                audio2.ogg
-                Segment.json
+	│   icon.svg
+	│   RadioChannel.json
+	│
+	└───program1
+		│   Program.json
+		│
+		└───Playlist
+				audio1.ogg
+				audio2.ogg
+				Segment.json
 ```
 
 
 CustomRadio
 └───TestNetwork
-    │   icon.svg
-    │   RadioNetwork.json
-    │
-    └───JsonAndPath
-        │   icon.svg
-        │   RadioChannel.json
-        │
-        └───program1
-            │   Program.json
-            │
-            └───Playlist
-                │   Segment.json
-                │
-                ├───Portal - Turret Wife Serenade
-                │       Portal 2 - Turret wife.json
-                │       Portal 2 - Volume 1 - Track 19 - Turret Wife Serenade [Remix].ogg
-                │
-                └───Portal Radio
-                         Portal Radio DECOMPRESSED.ogg
-                         Portal Radio.json
+	│   icon.svg
+	│   RadioNetwork.json
+	│
+	└───JsonAndPath
+		│   icon.svg
+		│   RadioChannel.json
+		│
+		└───program1
+			│   Program.json
+			│
+			└───Playlist
+				│   Segment.json
+				│
+				├───Portal - Turret Wife Serenade
+				│       Portal 2 - Turret wife.json
+				│       Portal 2 - Volume 1 - Track 19 - Turret Wife Serenade [Remix].ogg
+				│
+				└───Portal Radio
+						 Portal Radio DECOMPRESSED.ogg
+						 Portal Radio.json
 
 </details> -->
 
@@ -280,12 +300,12 @@ Here are all the steps to create a custom radio Network:
 6. (OPTIONAL) IF you want more customization, you can create a JSON file named `RadioNetwork.json`, open it and copy/past this code : 
 ```json
 {
-    "name": "",
-    "nameId": "My Network",
-    "description": "A custom Network",
-    "descriptionId": "A custom Network",
-    "icon": "coui://extendedradio/resources/DefaultIcon.svg",
-    "allowAds": true
+	"name": "",
+	"nameId": "My Network",
+	"description": "A custom Network",
+	"descriptionId": "A custom Network",
+	"icon": "coui://extendedradio/resources/DefaultIcon.svg",
+	"allowAds": true
 }
 ```
 If you want more information about this code, [Radio Network Wiki](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#radio-network)
@@ -299,10 +319,10 @@ Here are all the steps to create a custom radio channel:
 6. (OPTIONAL) IF you want more customization, you can create a JSON file named `RadioChannel.json`, open it and copy/past this code : 
 ```json
 {
-    "name": "My cool radio",
-    "nameId": "My cool radio",
-    "description": "My cool radio",
-    "icon": "coui://extendedradio/resources/DefaultIcon.svg",
+	"name": "My cool radio",
+	"nameId": "My cool radio",
+	"description": "My cool radio",
+	"icon": "coui://extendedradio/resources/DefaultIcon.svg",
 }
 ```
 If you want more information about this code, [Radio Channel Wiki](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#radio-channel)
