@@ -27,11 +27,11 @@ First you need to create your radio/network, you can create [RadioNetwork](https
 
 Once you create your radio/network, you can zip the CustomRadios folder, and add it at the root of your mod. You need to zip it because Thunderstore mod manager destroy the file structure when installing mod.
 
-Now you need to create a mod, you can download this template made by [Captain-Of-Coit here](https://github.com/Captain-Of-Coit/cities-skylines-2-mod-template).
+Now you need to create a mod, you can download this template made by [Captain-Of-Coit here](https://github.com/Captain-Of-Coit/cities-skylines-2-mod-template) or use my [radio mod example](https://github.com/AlphaGaming7780/MyRadioMod).
 
 Once you set up the mod correctly, you need to add the code to load the icon for your radio/network, to unzip your radio/network and the code that load your radio into the game.
 
-Here there is an example code to add in your patch file :
+Here there is an example code to add in your patches file :
 <details>
 <summary>Example Code for patches</summary>
 
@@ -49,6 +49,9 @@ internal class GameManager_InitializeThumbnails
 
 	static void Prefix(GameManager __instance)
 	{	
+
+		// This code extracts the zip if it exists.
+
 		if(File.Exists(pathToZip)) {
 			ZipFile.ExtractToDirectory(pathToZip, Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location));
 			File.Delete(pathToZip);
