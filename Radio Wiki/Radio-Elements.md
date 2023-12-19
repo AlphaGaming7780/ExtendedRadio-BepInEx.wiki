@@ -103,7 +103,6 @@ The AudioAsset is an essential compoent of the radio, he let you override the da
 ## The JSON Format
 ```json
 {
-    "SongName": "MyCoolSong.ogg",
     "Title": null,
     "Album": null,
     "Artist": null,
@@ -124,8 +123,7 @@ The AudioAsset is an essential compoent of the radio, he let you override the da
 ## The properties
 | Key | Value Type | Default Value | Description |
 | -   | -          | -             | -           |
-| SongName | String | NULL | The name of the file. |
-| Title | String[] | NULL | |
+| Title | String | NULL | |
 | Album | String | NULL |  |
 | Artist | String | NULL |  |
 | Type | String | NULL |  |
