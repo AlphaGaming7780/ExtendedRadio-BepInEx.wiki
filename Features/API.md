@@ -29,7 +29,7 @@ ExtendedRadio.ExtendedRadio.RegisterCustomRadioDirectory(path)
 ```
 Arguments :
 
-- path : String : The path to your custom radio directory, Example of value : `Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location)+"\\MyCustomRadioDirectory"`
+- path : String : The path to your custom radio directory, Example of value : `Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location)+"\\CustomRadios"`
 
 ## AddRadioNetworkToTheGame
 This method let you add a RadioNetwork to the game. This function need to be called during the `CallOnRadioLoad` event.
