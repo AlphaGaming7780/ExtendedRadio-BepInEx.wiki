@@ -374,7 +374,7 @@ CustomRadios
         │   RadioChannel.json (OPTIONAL)
         │
         ├───audio1
-        │		audio1.json (OPTIONAL)
+        │       audio1.json (OPTIONAL)
         │       audio1.ogg
         │
         └───audio2
