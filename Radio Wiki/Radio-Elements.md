@@ -34,6 +34,7 @@ You can find the radio channel at the left of the Radio Player under the Radio N
     "nameId": "My cool radio",
     "description": "My cool radio",
     "icon": "coui://extendedradio/resources/DefaultIcon.svg",
+    "network": "Public Citizen Radio" ,
 }
 ```
 ## The properties
@@ -43,6 +44,7 @@ You can find the radio channel at the left of the Radio Player under the Radio N
 | nameId|     String | NULL | The name of the program |
 | description | String | NULL | The description of the program |
 | icon | String | NULL | The path to the icon, [More Information](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/icon) |
+| Network (Optional) | String | NULL | The name of the network this radio channel is in. The mod handle that, only use this proprety for test or debug. |
 
 # Program
 

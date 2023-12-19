@@ -1,5 +1,8 @@
 # More information about the ICON
 
+> [!WARNING]  
+> This page is out of date, all the information here is still good, but not explained in the right terms.
+
 Would you like further information regarding the path of an icon?
 
 You've come to the right place.
