@@ -41,7 +41,7 @@ Here is the step to find the CustomRadios folder:
 Once you found or create the CustomRadios folder you can start creating your radio.
 To create a custom radio there is two ways :
 > [!NOTE]  
-> If you only want to create a radio with music easly, I recommend that you use this method, [before 0.3.0 method](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-before-030), but tthis method is not recommended for big radio with a lot of files and mods.
+> If you only want to create a radio with music easly, I recommend that you use this method, [before 0.3.0 method](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-before-030), but this method is not recommended for big radio with a lot of files and mods.
 
 |     | [Before 0.3.0](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-before-030) | [After 0.3.0](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-after-030) |
 | - | :----------: | :---------: |
