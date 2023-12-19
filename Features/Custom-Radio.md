@@ -11,9 +11,38 @@
 > - `BepInEx/plugins/ExtendedRadio/CustomRadios`, this folder is for personal radio and if you use Thunderstorm Mod Manager (TMM) you can't use it, because TMM delete everything when it updates the mod.
 > - `BepInEx/plugins/ExtendedRadio_mods/CustomRadios` these folders might not exist, but if you create them, it will work. This folder can be used by everyone.
 
-During the process of creating a custom radio, I recomend you to have this section of the wiki next to you : [Files hierarchy](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#files-hierarchy)
+> [!NOTE]  
+> During the process of creating a custom radio, I recomend you to have this section of the wiki next to you : [Files hierarchy](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#files-hierarchy).  
+And if you need example of custom radio, just download radio mod from Thunderstore, like the ones made by [CityRat](https://thunderstore.io/c/cities-skylines-ii/p/CityRat/)
 
-To create a custom radio there are two ways :
+First find the folder `CustomRadios`, The position of this folder may vary depending on whether you are using Thunderstore Mod Manager (TMM) or not.
+<details>
+<summary>I use TMM</summary>
+
+Here is the step to find the CustomRadios folder: 
+1. Open TMM and go in the settings TAB
+![TMM_Settings](Images/TMM_Settings.png)
+2. Once you are in the Settings TAB, click on `Browse profile folder`
+![Browse Profile Folder](Images/BrowseProfileFolder.png)
+3. In the opened file explorer, go into the `BepInEx` folder.
+4. Go into the `plugins` folder.
+5. now you can create a new folder named `ExtendedRadio_mods` and go inside.
+6. Create a new folder named `CustomRadios`.
+
+</details>
+<details>
+<summary>I don't use TMM</summary>
+
+Here is the step to find the CustomRadios folder: 
+1. Go inside your game directory.
+2. Go inside the `BepInEx` folder.
+3. Go inside the `plugins` folder.
+5. now you can create a new folder named `ExtendedRadio_mods` and go inside.
+6. Create a new folder named `CustomRadios`.
+</details>
+
+Once you found or create the CustomRadios folder you can start creating your radio.
+To create a custom radio there is two ways :
 |     | [Before 0.3.0](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-before-030) | [After 0.3.0](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-after-030) |
 | - | :----------: | :---------: |
 | Custom Radio Network | ✅ | ✅ |
@@ -74,36 +103,6 @@ Here are all the steps to create a custom radio Network:
 If you want more information about this code, [Radio Network Wiki](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#radio-network)
 
 # Create a radio after 0.3.0
-
-> [!NOTE]  
-> I recomend you to have this section of the wiki next to you : [Files hierarchy](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#files-hierarchy).  
-And if you need example of custom radio, just download radio mod from Thunderstore, like the ones made by [CityRat](https://thunderstore.io/c/cities-skylines-ii/p/CityRat/)
-
-First find the folder `CustomRadios`, The position of this folder may vary depending on whether you are using Thunderstore Mod Manager (TMM) or not.
-<details>
-<summary>I use TMM</summary>
-
-Here is the step to find the CustomRadios folder: 
-1. Open TMM and go in the settings TAB
-![TMM_Settings](Images/TMM_Settings.png)
-2. Once you are in the Settings TAB, click on `Browse profile folder`
-![Browse Profile Folder](Images/BrowseProfileFolder.png)
-3. In the opened file explorer, go into the `BepInEx` folder.
-4. Go into the `plugins` folder.
-5. now you can create a new folder named `ExtendedRadio_mods` and go inside.
-6. Create a new folder named `CustomRadios`.
-
-</details>
-<details>
-<summary>I don't use TMM</summary>
-
-Here is the step to find the CustomRadios folder: 
-1. Go inside your game directory.
-2. Go inside the `BepInEx` folder.
-3. Go inside the `plugins` folder.
-5. now you can create a new folder named `ExtendedRadio_mods` and go inside.
-6. Create a new folder named `CustomRadios`.
-</details>
 
 Here's a summary of how to create a custom radio:
 1. First you need to [create a network](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-network)
