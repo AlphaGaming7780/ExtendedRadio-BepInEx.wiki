@@ -1,12 +1,16 @@
-# Event
+# ExtendedRadio
 
-## CallOnRadioLoad
-This event is called when the mod load the custom radio. You can use it like this : 
+## Event
+
+### CallOnRadioLoad
+This event is called after the mod load the custom radio and radio add-ons. You can use it like this : 
 ```cs
 ExtendedRadio.ExtendedRadio.CallOnRadioLoad += FunctionToCall;
 ```
 
-# Method
+# CustomRadios
+
+## Method
 
 > [!NOTE]  
 > I named some method using a paterne.
@@ -20,23 +24,23 @@ ExtendedRadio.ExtendedRadio.CallOnRadioLoad += FunctionToCall;
 > - Radio: Is used when it converts/creates an entire radio, which creates a RadioChannel with all programs and segments inside.
 > - RadioChannel: Is used when it converts/create a RadioChannel component/element, there is no program inside.
 
-## RegisterCustomRadioDirectory
+### RegisterCustomRadioDirectory
 This method add your `CustomRadio` directory to the a List. ExtendedRadio loop inside this list and load all the radio/network inside your folder.
 
 Example : 
 ```cs
-ExtendedRadio.ExtendedRadio.RegisterCustomRadioDirectory(path)
+ExtendedRadio.CustomRadios.RegisterCustomRadioDirectory(path)
 ```
 Arguments :
 
 - path : String : The path to your custom radio directory, Example of value : `Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location)+"\\CustomRadios"`
 
-## AddRadioNetworkToTheGame
+### AddRadioNetworkToTheGame
 This method let you add a RadioNetwork to the game. This function need to be called during the `CallOnRadioLoad` event.
 
 Example :
 ```cs
-ExtendedRadio.ExtendedRadio.AddRadioNetworkToTheGame(radioNetwork);
+ExtendedRadio.CustomRadios.AddRadioNetworkToTheGame(radioNetwork);
 ```
 Arguments :
 
@@ -46,12 +50,12 @@ Return :
 - true : If the RadioNetwork is added correctly.
 - false : Failed to add the RadioNetwork, because it already exists.
 
-## AddRadioChannelToTheGame
+### AddRadioChannelToTheGame
 This method let you add a RadioChannel to the game. This function need to be called during the `CallOnRadioLoad` event.
 
 Example :
 ```cs
-ExtendedRadio.ExtendedRadio.AddRadioChannelToTheGame(radioChannel);
+ExtendedRadio.CustomRadios.AddRadioChannelToTheGame(radioChannel);
 ```
 Arguments :
 
@@ -61,12 +65,12 @@ Return :
 - true : If the RadioChannel is added correctly.
 - false : Failed to add the RadioChannel, because it already exists.
 
-## JsonToRadio
+### JsonToRadio
 This method create a radio channel with all is program and segment.
 
 Example :
 ```cs
-ExtendedRadio.ExtendedRadio.JsonToRadio(path, radioNetworkName);
+ExtendedRadio.CustomRadios.JsonToRadio(path, radioNetworkName);
 ```
 Arguments :
 - path : String : The path of the folder that contain the `RadioChannel.json` file.
@@ -74,36 +78,48 @@ Arguments :
 
 Return : a RadioChannel.
 
-## JsonToRadioChannel
+### JsonToRadioNetwork
+This method create a radio network from is Json file.
+
+Example :
+```cs
+ExtendedRadio.CustomRadios.JsonToRadioNetwork(path);
+```
+Arguments :
+- path : String : The path of the folder that contain the `RadioNetwork.json` file.
+
+Return : a RadioNetwork.
+
+### JsonToRadioChannel
 This method create a radio channel from is Json file.
 
 Example :
 ```cs
-ExtendedRadio.ExtendedRadio.JsonToRadioChannel(path);
+ExtendedRadio.CustomRadios.JsonToRadioChannel(path);
 ```
 Arguments :
 - path : String : The path of the folder that contain the `RadioChannel.json` file.
 
 Return : a RadioChannel.
 
-## JsonToProgram
+### JsonToProgram
 This method create a Program from is Json file.
 
 Example :
 ```cs
-ExtendedRadio.ExtendedRadio.JsonToProgram(path);
+ExtendedRadio.CustomRadios.JsonToProgram(path);
 ```
 Arguments :
 - path : String : The path of the folder that contain the `Program.json` file.
 
 Return : a Program.
 
-## JsonToSegment
+### JsonToSegment
 This method create a Segment from is Json file.
 
 Example :
 ```cs
-ExtendedRadio.ExtendedRadio.JsonToSegment(path);
+ExtendedRadio.CustomRadios.JsonToSegment(path);
 ```
 Arguments :
 - path : String : The path of the folder that contain the `Segment.json` file.

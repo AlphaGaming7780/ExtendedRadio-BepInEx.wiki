@@ -1,5 +1,12 @@
 Welcome to the ExtendedRadio wiki!
 
+> [!IMPORTANT]
+> This wiki is made for the 0.4.0 version.
+
+> [!WARNING]  
+> This mod is still in development, so this wiki is maybe out of date, if you have any issue join the discord in the [Community Section](https://github.com/AlphaGaming7780/ExtendedRadio?tab=readme-ov-file#community) and ping me (triton_supreme).
+
+
 # Features
 - [Custom Radio](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio)
 - [API](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/API)

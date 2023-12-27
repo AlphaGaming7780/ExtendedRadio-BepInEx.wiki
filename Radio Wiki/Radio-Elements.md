@@ -1,54 +1,53 @@
-# Radio Network
+
+# CustomRadios
+
+## Radio Network
 The Radio Network can be see has a countainer for radio, In game, it is the two icon at the top left corner of the radio player.
 
-## The JSON Format
+### The JSON Format
 ```json
 {
-    "name": "",
-    "nameId": "My Network",
+    "name": "The name of your Network",
     "description": "A custom Network",
     "descriptionId": "A custom Network",
     "icon": "coui://extendedradio/resources/DefaultIcon.svg",
     "allowAds": true
 }
 ```
-## The properties
+### The properties
 | Key | Value Type | Default Value | Description |
 | -   | -          | -             | -           |
-| name|     String | NULL | Don't change this. |
-| nameId|     String | NULL | The name of the Network |
+| name|     String | NULL | The name of the Network. |
 | description | String | NULL | The description of the network |
 | descriptionId | String | NULL | The description of the network |
 | icon | String | NULL | The path to the icon, [More Information](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/icon) |
 | allowAds | Bool | NULL |  |
 
 
-# Radio Channel
+## Radio Channel
 The Radio Channel is the base of your radio.
 You can find the radio channel at the left of the Radio Player under the Radio Network.
 
-## The JSON Format
+### The JSON Format
 ```json
 {
     "name": "My cool radio",
-    "nameId": "My cool radio",
     "description": "My cool radio",
     "icon": "coui://extendedradio/resources/DefaultIcon.svg",
     "network": "Public Citizen Radio" ,
 }
 ```
-## The properties
+### The properties
 | Key | Value Type | Default Value | Description |
 | -   | -          | -             | -           |
 | name|     String | NULL | The name of the program |
-| nameId|     String | NULL | The name of the program |
 | description | String | NULL | The description of the program |
 | icon | String | NULL | The path to the icon, [More Information](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/icon) |
 | Network (Optional) | String | NULL | The name of the network this radio channel is in. The mod handle that, only use this proprety for test or debug. |
 
-# Program
+## Program
 
-## The JSON Format
+### The JSON Format
 ```json
 {
     "name": "My Custom Program",
@@ -61,7 +60,7 @@ You can find the radio channel at the left of the Radio Player under the Radio N
 }
 ```
 
-## The properties
+### The properties
 
 | Key | Value Type | Default Value | Description |
 | -   | -          | -             | -           |
@@ -74,11 +73,11 @@ You can find the radio channel at the left of the Radio Player under the Radio N
 | pairIntroOutro | Bool | NULL |  |
 
 
-# Segment
+## Segment
 
 The segment is an essential compoent of the radio, he store all the Audio Asset and say what these AudioAsset is for.
 
-## The JSON Format
+### The JSON Format
 ```json
 {
     "type": "Playlist",
@@ -89,18 +88,18 @@ The segment is an essential compoent of the radio, he store all the Audio Asset 
     "clipsCap": 2
 }
 ```
-## The properties
+### The properties
 | Key | Value Type | Default Value | Description |
 | -   | -          | -             | -           |
 | type | String | NULL | The possible type are : `Playlist`, `Talkshow`, `PSA`, `Weather`, `News`, `Commercial` and `Emergency`.|
 | tags | String[] | NULL |  |
 | clipsCap | String | NULL | The clipscap it's the amount of AudioAsset to loads when the game want plays this segment. When the game wants to load this segment is going to randomly take the clipsCap amount of AudioAsset from all. |
 
-# AudioAsset
+## AudioAsset
 
 The AudioAsset is an essential compoent of the radio, he let you override the date of your audio file.
 
-## The JSON Format
+### The JSON Format
 ```json
 {
     "Title": null,
@@ -120,7 +119,7 @@ The AudioAsset is an essential compoent of the radio, he let you override the da
     "fadeoutTime": 1
 }
 ```
-## The properties
+### The properties
 | Key | Value Type | Default Value | Description |
 | -   | -          | -             | -           |
 | Title | String | NULL | |
@@ -140,3 +139,23 @@ The AudioAsset is an essential compoent of the radio, he let you override the da
 | fadeoutTime | Int | -1 |  |
 
 
+# RadioAddons
+
+## RadioAddon
+
+### The JSON Format
+```json
+{
+    "RadioNetwork": "My Network",
+    "RadioChannel": "I love My Radio",
+    "Program": "My Custom Program",
+    "SegmentType": "Playlist"
+}
+``` 
+### The properties
+| Key | Value Type | Default Value | Description |
+| -   | -          | -             | -           |
+| RadioNetwork | String | NULL | The name of the network |
+| RadioChannel | String | NULL | The name of the rad channel |
+| Program | String | NULL | the name of the program |
+| SegmentType | String | NULL | the segment type, can be `Playlist`, `Talkshow`, `PSA`, `Weather`, `News`, `Commercial` and `Emergency`.|

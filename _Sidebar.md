@@ -15,6 +15,8 @@
     * [Radio mod](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#radio-mod)
     * [Files hierarchy](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#files-hierarchy)
 
+* [Radio Add-ons](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/RadioAddons)
+
 * [API](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/API)
     * [Event](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/API#event)
     * [Method](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/API#method)

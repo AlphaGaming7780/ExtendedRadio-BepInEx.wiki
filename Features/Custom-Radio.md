@@ -1,8 +1,5 @@
 # How to create a personalized/custom radio ?
 
-> [!WARNING]  
-> This mod is still in development, so this wiki is maybe out of date, if you have any issue join the discord in the [Community Section](https://github.com/AlphaGaming7780/ExtendedRadio?tab=readme-ov-file#community) and ping me (triton_supreme).
-
 > [!IMPORTANT]  
 > There are two folder where you can put your RadioChannel and RadioNetwork : 
 > - `BepInEx/plugins/ExtendedRadio/CustomRadios`, this folder is for personal radio and if you use Thunderstorm Mod Manager (TMM) you can't use it, because TMM delete everything when it updates the mod.
@@ -12,33 +9,10 @@
 > During the process of creating a custom radio, I recomend you to have this section of the wiki next to you : [Files hierarchy](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#files-hierarchy).  
 And if you need example of custom radio, just download radio mod from Thunderstore, like the ones made by [CityRat](https://thunderstore.io/c/cities-skylines-ii/p/CityRat/)
 
-First find the folder `CustomRadios`, The position of this folder may vary depending on whether you are using Thunderstore Mod Manager (TMM) or not.
-<details>
-<summary>I use TMM</summary>
+First you need to [find the folder `ExtendedRadio_mods`](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/locate#how-to-find-the-folder-ExtendedRadio_mods)
+, In this folder, if the folder `CustomRadios` doesn't exist, create it.
 
-Here is the step to find the CustomRadios folder: 
-1. Open TMM and go in the settings TAB
-![TMM_Settings](Images/TMM_Settings.png)
-2. Once you are in the Settings TAB, click on `Browse profile folder`
-![Browse Profile Folder](Images/BrowseProfileFolder.png)
-3. In the opened file explorer, go into the `BepInEx` folder.
-4. Go into the `plugins` folder.
-5. now you can create a new folder named `ExtendedRadio_mods` and go inside.
-6. Create a new folder named `CustomRadios`.
-
-</details>
-<details>
-<summary>I don't use TMM</summary>
-
-Here is the step to find the CustomRadios folder: 
-1. Go inside your game directory.
-2. Go inside the `BepInEx` folder.
-3. Go inside the `plugins` folder.
-5. now you can create a new folder named `ExtendedRadio_mods` and go inside.
-6. Create a new folder named `CustomRadios`.
-</details>
-
-Once you found or create the CustomRadios folder you can start creating your radio.
+Once you found or create the `CustomRadios` folder you can start creating your radio.
 To create a custom radio there is two ways :
 > [!NOTE]  
 > If you only want to create a radio with music easly, I recommend that you use this method, [before 0.3.0 method](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-before-030), but this method is not recommended for big radio with a lot of files and mods.
@@ -68,7 +42,6 @@ Here are all the steps to create a custom radio channel:
 ```json
 {
     "name": "My cool radio",
-    "nameId": "My cool radio",
     "description": "My cool radio",
     "icon": "coui://extendedradio/resources/DefaultIcon.svg",
 }
@@ -92,8 +65,7 @@ Here are all the steps to create a custom radio Network:
 6. (OPTIONAL) IF you want more customization, you can create a JSON file named `RadioNetwork.json`, open it and copy/past this code : 
 ```json
 {
-    "name": "",
-    "nameId": "My Network",
+    "name": "My Network",
     "description": "A custom Network",
     "descriptionId": "A custom Network",
     "icon": "coui://extendedradio/resources/DefaultIcon.svg",
@@ -119,8 +91,7 @@ Here are all the steps to create a custom radio network :
     2.1. Inside this `RadioNetwork.json` copy/past this :
     ```json
     {
-        "name":"",
-        "nameId": "ReplaceThisWithTheNameOfYourNetwork",
+        "name":"Replace This With The Name Of Your Network",
         "description": "A small description of your network IE a tag line or moto",
         "descriptionId": "A small description of your network IE a tag line or moto",
         "icon": "coui://extendedradio/resources/DefaultIcon.svg",
@@ -141,9 +112,8 @@ To create a Radio Channel follow this steps:
 3) Open the file you just create and copy/past this code and edit as needed ([more information](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Radio-Elements#radio-channel)) :
     ```json
     {
-        "name": "TheNameOfYourRadioChannel",
-        "nameId": "TheNameOfYourRadioChannel",
-        "description": "TheDescriptionOfYourRadioStation",
+        "name": "The Name Of Your Radio Channel",
+        "description": "The Description Of Your Radio Channel",
         "icon": "coui://extendedradio/resources/DefaultIcon.svg",
     }
     ```
@@ -309,41 +279,6 @@ If you don't know how to create a mod, join one or the two discord mentioned in 
 
 <details>
 <summary>Before 0.3.0</summary>
-<!-- <details>
-<summary>Without a Network</summary>
-
-```
-CustomRadios
-└───My Cool Radio Channel
-    │   icon.svg (OPTIONAL)
-    │   RadioChannel.json (OPTIONAL)
-    │
-    └───audiofiles
-            audio1.ogg
-            audio1.json (OPTIONAL)
-            audio2.ogg
-            audio2.json (OPTIONAL)
-```
-
-```
-CustomRadios
-└───My Cool Radio Channel
-    │   icon.svg (OPTIONAL)
-    │   RadioChannel.json (OPTIONAL)
-    │
-    ├───audio1
-    │		audio1.json (OPTIONAL)
-    │       audio1.ogg
-    │
-    └───audio2
-            audio2.ogg
-            audio2.json (OPTIONAL)
-```
-
-</details> -->
-
-<!-- <details>
-<summary>With a Network</summary> -->
 
 ```
 CustomRadios
@@ -380,59 +315,11 @@ CustomRadios
                 audio2.ogg
                 audio2.json (OPTIONAL)
 ```
-<!-- </details> -->
+
 </details>
 
 <details>
 <summary>After 0.3.0</summary>
-
-<!-- <details>
-<summary>Without a Network</summary>
-
-```
-CustomRadios
-└───My Cool Radio Channel
-    │   icon.svg (OPTIONAL)
-    │   RadioChannel.json (OPTIONAL)
-    │
-    └───program1
-        │   Program.json (OPTIONAL)
-        │
-        └───Playlist
-            │   Segment.json (OPTIONAL)
-            │
-            └───audiofiles
-                    audio1.ogg
-                    audio1.json (OPTIONAL)
-                    audio2.ogg
-                    audio2.json (OPTIONAL)
-```
-
-```
-CustomRadios
-└───My Cool Radio Channel
-    │   icon.svg (OPTIONAL)
-    │   RadioChannel.json (OPTIONAL)
-    │
-    └───program1
-        │   Program.json (OPTIONAL)
-        │
-        └───Playlist
-            │   Segment.json (OPTIONAL)
-            │
-            ├───audio1
-            │		audio1.json (OPTIONAL)
-            │       audio1.ogg
-            │
-            └───audio2
-                    audio2.ogg
-                    audio2.json (OPTIONAL)
-```
-
-</details> -->
-
-<!-- <details>
-<summary>With a Network</summary> -->
 
 ```
 CustomRadios
@@ -481,7 +368,7 @@ CustomRadios
                         audio2.ogg
                         audio2.json (OPTIONAL)
 ```
-<!-- </details> -->
+
 </details>
 
 > [!NOTE]  
