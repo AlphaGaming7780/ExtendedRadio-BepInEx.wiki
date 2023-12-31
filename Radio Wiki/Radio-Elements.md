@@ -120,23 +120,23 @@ The AudioAsset is an essential compoent of the radio, he let you override the da
 }
 ```
 ### The properties
-| Key | Value Type | Default Value | Description |
-| -   | -          | -             | -           |
-| Title | String | NULL | |
-| Album | String | NULL |  |
-| Artist | String | NULL |  |
-| Type | String | NULL |  |
-| Brand | String | NULL |  |
-| RadioStation | String | NULL | The RadioStation/RadioNetwork where this AudioAsset play. |
-| RadioChannel | String | NULL | The RadioChannel where this AudioAsset play. |
-| PSAType | String | NULL |  |
-| AlertType | String | NULL |  |
-| NewsType | String | NULL |  |
-| WeatherType | String | NULL |  |
-| loopStart | Int | -1 |  |
-| loopEnd | Int | -1 |  |
-| alternativeStart | Int | -1 |  |
-| fadeoutTime | Int | -1 |  |
+| Key | Value Type | Used by {SegmentType} | Default Value | Description |
+| -   | -          | -                     | -             | -           |
+| Title | String | `Playlist` | NULL | |
+| Album | String | `Playlist` | NULL |  |
+| Artist | String | `Playlist` | NULL |  |
+| Type | String | ALL | NULL |  |
+| Brand | String | `Commercial` | NULL |  |
+| RadioStation | ALL | String | NULL | The RadioStation/RadioNetwork where this AudioAsset play. |
+| RadioChannel | ALL | String | NULL | The RadioChannel where this AudioAsset play. |
+| PSAType | String | `PSA` | NULL |  |
+| AlertType | String | | NULL |  |
+| NewsType | String | `News` | NULL |  |
+| WeatherType | String | `Weather` | NULL |  |
+| loopStart | Int | | -1 |  |
+| loopEnd | Int | | -1 |  |
+| alternativeStart | Int | | -1 |  |
+| fadeoutTime | Int | | -1 |  |
 
 
 # RadioAddons
