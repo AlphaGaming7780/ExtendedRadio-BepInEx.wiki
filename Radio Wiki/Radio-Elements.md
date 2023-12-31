@@ -120,6 +120,9 @@ The AudioAsset is an essential compoent of the radio, he let you override the da
 }
 ```
 ### The properties
+> [!NOTE]  
+> Every property here is optional.
+
 | Key | Value Type | Used by {SegmentType} | Default Value | Description |
 | -   | -          | -                     | -             | -           |
 | Title | String | `Playlist` | NULL | |
