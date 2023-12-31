@@ -81,10 +81,7 @@ The segment is an essential compoent of the radio, he store all the Audio Asset 
 ```json
 {
     "type": "Playlist",
-    "tags": [
-        "type:Music",
-        "radio channel:TestRadio"
-    ],
+    "tags": [],
     "clipsCap": 2
 }
 ```
