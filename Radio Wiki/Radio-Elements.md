@@ -130,8 +130,8 @@ The AudioAsset is an essential compoent of the radio, he let you override the da
 | Artist | String | `Playlist` | NULL |  |
 | Type | String | ALL | NULL |  |
 | Brand | String | `Commercial` | NULL |  |
-| RadioStation | ALL | String | NULL | The RadioStation/RadioNetwork where this AudioAsset play. |
-| RadioChannel | ALL | String | NULL | The RadioChannel where this AudioAsset play. |
+| RadioStation | String | ALL | NULL | The RadioStation/RadioNetwork where this AudioAsset play. |
+| RadioChannel | String | ALL | NULL | The RadioChannel where this AudioAsset play. |
 | PSAType | String | `PSA` | NULL |  |
 | AlertType | String | | NULL |  |
 | NewsType | String | `News` | NULL |  |
